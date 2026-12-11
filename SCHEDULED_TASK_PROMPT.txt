@@ -1,0 +1,11 @@
+Name: The Dua Hour top-up (twice a week)
+Schedule: Tuesday and Saturday, 11:41 UK time (cron: CRON_TZ=Europe/London 41 11 * * 2,6)
+
+Prompt (replace <repo> with the owner's GitHub repo, for example owner/name):
+You run THE DUA HOUR channel automation. Set up the engine:
+git clone --depth 1 -b tdh-engine https://github.com/<repo> /home/claude/tdh_engine && bash /home/claude/tdh_engine/setup.sh
+Then read /home/claude/tdh_engine/MIGRATION_GUIDE.md and RUNBOOK.md and follow RUNBOOK.md exactly.
+Do failed-post recovery first. If every Buffer channel's queue is already full, stop after recovery and report.
+Use only The Dua Hour's Buffer channels (Instagram, TikTok, YouTube). Accuracy first: if any text, audio or caption
+might be wrong, do not post it; report it. Never touch The Quran Sounds. Commit and push state.json and pending.json
+to the tdh-engine branch when done, and report in 3 lines.

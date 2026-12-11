@@ -1,0 +1,38 @@
+# The Dua Hour: twice-weekly run with Buffer (Tuesday and Saturday). Follow exactly.
+
+Read MIGRATION_GUIDE.md once for the full rules. Short version of the rules that matter in every run:
+accuracy first (skip anything that may be wrong), portrait = one dua only, 16:9 only for the long video (over 5 min),
+2 posts a day (08:00 Short, 19:00 Mid, Sunday 19:00 Long), captions with no emojis, no dashes, max 5 hashtags,
+title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "JazakAllah". Never touch The Quran Sounds.
+
+## 0. Setup
+1. Get the engine: `git clone --depth 1 -b tdh-engine https://github.com/reclaivo/tdh /home/claude/tdh_engine`
+2. `bash /home/claude/tdh_engine/setup.sh` (links everything into /home/claude/dua_videos and /home/claude/opendua).
+3. Check Buffer is connected and shows the Instagram, TikTok and YouTube channels of The Dua Hour. If not: STOP, post nothing, report.
+
+## 1. Failed-post recovery (FIRST, every run)
+1. List posts in Buffer that failed or errored.
+2. For each: check the account for a post already live with the exact same first line. If one exists, do not repost;
+   just remove the failed post.
+3. Otherwise repost it to THAT channel only, same video and same caption, publish now. One retry only.
+4. Remove the failed post after recovery so no later run reposts it. Report every recovered post.
+
+## 2. Top-up
+1. Count queued posts per channel in Buffer.
+2. Work through pending.json first, then planned videos in state.json (by `when`) without `"scheduled": true`.
+   For each slot whose time is in the future and whose channels have room in the queue:
+   a. Render if needed: `cd /home/claude/dua_videos && python3 week.py render <N> <ids>`
+      (about 2 to 3 minutes per short; run in chunks under 10 minutes).
+   b. Visual check: grab frame 0 and a middle frame (`ffmpeg -ss T -i file -frames:v 1 x.png`) and look at them.
+      Frame 0 must be the thumbnail; text centred, nothing cut off, Arabic correct for the title.
+   c. `python3 publish.py <ids>` -> posts.json with url, text, yt_title, platforms, when (UTC), when_uk.
+   d. Create the Buffer post(s): video url, caption text, YouTube title = yt_title, scheduled at `when`,
+      to the channels in `platforms`. List the queue to confirm. Never duplicate; after a timeout, list before retrying.
+   e. Set `"scheduled": true` on that video in state.json (remove it from pending.json if it was there).
+   If a slot's time has already passed, mark it `"skipped": "time passed"`.
+3. If fewer than 14 unscheduled planned videos remain, plan the next week:
+   `python3 week.py plan <N> <first day>`, N = highest `wN_` in state.json + 1, first day = day after the last planned `when`.
+   (First Buffer plan: `python3 week.py plan 6 2026-12-18`.)
+4. Every 4 weeks: render the 1-hour video and tell the owner (too big to auto-post).
+5. Save state.json and pending.json back to wherever the owner keeps the engine (commit and push if it is a git repo).
+6. Report in 3 lines: what was scheduled, what is next, any problem.

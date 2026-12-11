@@ -1,0 +1,37 @@
+HOW TO USE: in the new Claude account, start a new chat, attach TheDuaHour_complete.zip, then paste everything
+between the two lines below and send it.
+
+------------------------------------------------------------------------------------------------
+I am moving my YouTube/Instagram/TikTok channel THE DUA HOUR to this account. The attached zip
+(TheDuaHour_complete.zip) holds everything: the full rules, the video engine, all assets and the planning state.
+Set the whole channel up and automate it. Ask me only what you really need (Buffer connection, GitHub repo).
+
+Do this in order:
+1. Unzip the attachment to /home/claude/tdh_engine (so /home/claude/tdh_engine/MIGRATION_GUIDE.md exists).
+   Run `bash /home/claude/tdh_engine/setup.sh`. Check that ffmpeg works and that Pillow has raqm
+   (python3 -c "from PIL import features; print(features.check('raqm'))" must print True). Fix it if not.
+2. Read MIGRATION_GUIDE.md and RUNBOOK.md completely. Those are my rules. Follow every one of them exactly,
+   in this chat and in every automated run. Most important: accuracy first (never post anything that may be wrong),
+   portrait videos are one dua only, 16:9 only for the weekly long video, captions with no emojis, no dashes,
+   max 5 hashtags, title on line 1, and always the tdh@reclaivo.com line. Never touch The Quran Sounds.
+3. Posting is done with BUFFER (no Zapier, no Publer). Check whether a Buffer connector is connected here. If not,
+   find it and show me the connect button, or ask me for a Buffer API key. Then confirm you can see my three
+   Buffer channels: Instagram, TikTok and YouTube (The Dua Hour).
+4. Media hosting and storage: scheduled runs start in a fresh session and cannot see this chat's files, so the engine
+   must live in a GitHub repo. Ask me which GitHub repo to use (it can be a new empty repo of mine). Then:
+   a. Push the engine (everything except the originals/ folder) to a branch called `tdh-engine` of that repo.
+   b. Set REPO in engine/publish.py to that repo (it hosts the finished videos for Buffer: small files via the
+      `tdh-media` branch + jsDelivr, big files via GitHub Pages `tdh/`). Turn on GitHub Pages for that repo if needed.
+   c. Change step 0 of RUNBOOK.md to: `git clone --depth 1 -b tdh-engine https://github.com/<repo> /home/claude/tdh_engine`
+      then `bash /home/claude/tdh_engine/setup.sh`. Commit and push.
+5. Render ONE test Short with the engine, look at frame 0 and a middle frame yourself, then send me the video
+   so I can confirm the style (dark nature background, Amiri Arabic, transliteration, English, strong echo,
+   quiet nature sounds, thumbnail on frame 0, fade-out at the end). Wait for my OK.
+6. After my OK, do the first run of RUNBOOK.md: the old account (Publer) posts up to and including 17 Dec 2026.
+   This account posts from 18 Dec 2026, 2 a day (08:00 Short, 19:00 evening video, Sunday 19:00 long video), UK time.
+   Plan week 6 starting on 2026-12-18 (`python3 week.py plan 6 2026-12-18`), or from tomorrow if 18 Dec has passed.
+   Render, check, publish and schedule in Buffer as far as Buffer allows. Push state.json.
+7. Create a scheduled task (Tuesday and Saturday at 11:41 UK time, cron `CRON_TZ=Europe/London 41 11 * * 2,6`)
+   using the prompt in SCHEDULED_TASK_PROMPT.txt, with my repo filled in. Twice a week only, never daily.
+8. Tell me in a few lines: what is scheduled, when the next run is, and anything you need from me.
+------------------------------------------------------------------------------------------------
