@@ -1502,8 +1502,7 @@
    "T": 38.7,
    "starts": [
     0.0
-   ],
-   "scheduled": true
+   ]
   },
   {
    "id": "w6_05_short",
@@ -1524,8 +1523,7 @@
    "T": 15.2,
    "starts": [
     0.0
-   ],
-   "scheduled": true
+   ]
   },
   {
    "id": "w6_06_long",
@@ -1561,7 +1559,42 @@
     "Dua When Things Get Difficult",
     "Dua When Something Goes Wrong",
     "When Something Pleases or Upsets You"
-   ]
+   ],
+   "files": {
+    "landscape": "/home/claude/dua_videos/out_week6/w6_06_long_landscape.mp4"
+   },
+   "T": 343.9,
+   "starts": [
+    0.0,
+    97.8,
+    162.3,
+    184.9,
+    221.6,
+    243.7,
+    259.8,
+    271.4,
+    288.0,
+    311.1,
+    326.8,
+    333.5
+   ],
+   "yt_title": "Duas for Anxiety, Worry and Hardship | 6 Minutes of Authentic Duas | Hisn al-Muslim",
+   "caption": "Duas for Anxiety, Worry and Hardship from Hisn al-Muslim, with Arabic, transliteration and English translation. 12 authentic duas in about 6 minutes, recited calmly over nature sounds.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nDuas in this video:\n0:00 Dua of Istikharah\n1:38 Dua for Worry and Grief (1)\n2:42 Dua for Worry and Grief (2)\n3:05 Dua for Distress (1)\n3:42 Dua for Distress (2)\n4:04 Dua for Distress (3)\n4:20 Dua for Distress (4)\n4:31 Dua for Paying Off Debt (1)\n4:48 Dua for Paying Off Debt (2)\n5:11 Dua When Things Get Difficult\n5:27 Dua When Something Goes Wrong\n5:34 When Something Pleases or Upsets You\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\n#dua #islam #hisnulmuslim #theduahour #anxiety",
+   "names": [
+    "Dua of Istikharah",
+    "Dua for Worry and Grief (1)",
+    "Dua for Worry and Grief (2)",
+    "Dua for Distress (1)",
+    "Dua for Distress (2)",
+    "Dua for Distress (3)",
+    "Dua for Distress (4)",
+    "Dua for Paying Off Debt (1)",
+    "Dua for Paying Off Debt (2)",
+    "Dua When Things Get Difficult",
+    "Dua When Something Goes Wrong",
+    "When Something Pleases or Upsets You"
+   ],
+   "scheduled": true
   },
   {
    "id": "w6_07_short",
@@ -1582,8 +1615,7 @@
    "T": 11.4,
    "starts": [
     0.0
-   ],
-   "scheduled": true
+   ]
   },
   {
    "id": "w6_08_mid",
@@ -1607,8 +1639,7 @@
    "T": 48.3,
    "starts": [
     0.0
-   ],
-   "scheduled": true
+   ]
   },
   {
    "id": "w6_09_short",
@@ -1629,8 +1660,7 @@
    "T": 25.1,
    "starts": [
     0.0
-   ],
-   "scheduled": true
+   ]
   },
   {
    "id": "w6_10_mid",
@@ -1654,8 +1684,7 @@
    "T": 51.6,
    "starts": [
     0.0
-   ],
-   "scheduled": true
+   ]
   },
   {
    "id": "w6_11_short",
@@ -1793,6 +1822,42 @@
   ],
   "2": [
    "348057_medium.mp4"
+  ],
+  "74": [
+   "b6f0e7db-185947-876963225_medium.mp4"
+  ],
+  "120": [
+   "d69f5c66-345137_medium.mp4"
+  ],
+  "121": [
+   "16ec9cbc-18420-292228405_medium.mp4"
+  ],
+  "122": [
+   "4bce3508-88207-602915574_medium.mp4"
+  ],
+  "123": [
+   "358693_medium.mp4"
+  ],
+  "124": [
+   "217115_medium.mp4"
+  ],
+  "125": [
+   "140111-774507949_medium.mp4"
+  ],
+  "136": [
+   "163869-828669760_medium.mp4"
+  ],
+  "137": [
+   "e7ca1f50-16163-269541522_medium.mp4"
+  ],
+  "139": [
+   "3684d100-28707-371213524_medium.mp4"
+  ],
+  "144": [
+   "64d7f301-23881-337972830_medium.mp4"
+  ],
+  "218": [
+   "189813-887078786_medium.mp4"
   ]
  },
  "recovered": [
