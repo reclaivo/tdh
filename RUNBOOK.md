@@ -36,3 +36,8 @@ title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "Ja
 4. Every 4 weeks: render the 1-hour video and tell the owner (too big to auto-post).
 5. Save state.json and pending.json back to wherever the owner keeps the engine (commit and push if it is a git repo).
 6. Report in 3 lines: what was scheduled, what is next, any problem.
+
+## Buffer limits (learned 11 Dec 2026)
+- BufferTDH allows 10 scheduled posts PER CHANNEL. The weekly long video counts only against YouTube, so YouTube fills first. Schedule a video on all three channels or on none: if YouTube refuses, do not leave it on TikTok and Instagram only.
+- Long video (over 100 MB is refused): upload with upload_asset using `file` name and size, then PUT the file with curl to the returned URL. Post it on YouTube with type regularVideo. No GitHub Pages needed.
+- When the duas run out, start again from dua 1 with a different background clip (MIGRATION_GUIDE section 1 rule 6).
