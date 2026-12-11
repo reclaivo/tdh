@@ -71,7 +71,7 @@ Zapier and Publer are no longer used in the new account.
 - Audio:
   - Recitation by Muhammad Jumah (OpenDua audio), with **strong echo**:
     `aecho=0.8:0.9:110|220|330|440|550:0.45|0.33|0.23|0.15|0.09` (video2.ECHO = "strong", owner approved).
-  - Under it, very quiet nature sound throughout: 1 or 2 at random from fire, rain, stream, birds, wind (assets/sfx).
+  - Under it, very quiet nature sound throughout: 1 or 2 at random from rain, stream, birds, wind (assets/sfx). NEVER use the fire sound (owner: it sparks); it is deleted.
   - loudnorm on the mix.
 - Encoding: libx264 veryfast, CRF 21 (long CRF 23), yuv420p, 30 fps. maxrate 1250k for videos over 300 s, else 5M.
 
@@ -130,7 +130,7 @@ Nature clips and sounds: Pexels / Pixabay, downloaded by the owner.
 ## 9. What is in this package
 - `engine/`, `state.json`, `pending.json`, `setup.sh`: ready to run.
 - `assets/nature/`: 32 background clips (compressed for the engine).
-- `assets/sfx/`: fire, rain, stream, birds, wind (m4a loops).
+- `assets/sfx/`: rain, stream, birds, wind (m4a loops; fire removed for good).
 - `assets/fonts/`: Amiri Quran + FreeSerif family.
 - `assets/opendua/`: catalogue.json and every recitation.
 - `originals/`: the owner's original uploads (sound mp3s, Amiri font, OpenDua catalogue and audio zip,

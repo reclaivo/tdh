@@ -1,3 +1,4 @@
+import os
 """Dua video builder in the Quran-channel style (dark nature bg, centred serif text)."""
 import json, math, random, re, subprocess, os, glob
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -6,7 +7,7 @@ ROOT = "/home/claude/dua_videos"
 CAT = json.load(open("/home/claude/opendua/catalogue.json"))
 AUDIO = "/home/claude/opendua/audio/"
 NATURE = sorted(glob.glob(f"{ROOT}/nature/*.mp4"))
-SFX = sorted(glob.glob(f"{ROOT}/sfx_loops/*.wav") + glob.glob(f"{ROOT}/sfx_loops/*.m4a"))
+SFX = sorted(f for f in glob.glob(f"{ROOT}/sfx_loops/*.wav") + glob.glob(f"{ROOT}/sfx_loops/*.m4a") if "fire" not in os.path.basename(f).lower())  # fire removed: owner said never use it (sparking sound)
 F_AR = f"{ROOT}/fonts/AmiriQuran-Regular.ttf"
 F_B = f"{ROOT}/fonts/FreeSerifBold.ttf"
 F_I = f"{ROOT}/fonts/FreeSerifItalic.ttf"
