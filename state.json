@@ -45,7 +45,10 @@
   188,
   146,
   264,
-  136
+  136,
+  250,
+  231,
+  174
  ],
  "used_mid": [
   1,
@@ -89,14 +92,18 @@
   209,
   90,
   25,
-  103
+  103,
+  100,
+  80,
+  120
  ],
  "used_long_cats": [
   "Duas Before Sleeping",
   "Dhikr After Salah",
   "Morning & Evening Adhkar (Part 1)",
   "Duas for Anxiety, Worry and Hardship",
-  "Duas for Protection"
+  "Duas for Protection",
+  "Duas of Salah"
  ],
  "videos": [
   {
@@ -1709,7 +1716,7 @@
   {
    "id": "w6_11_short",
    "kind": "short",
-   "when": "2026-12-23T08:00:00",
+   "when": "2026-12-23T19:00:00",
    "entries": [
     8
    ],
@@ -1719,37 +1726,6 @@
    "yt_title": "Dua for Someone in New Clothes | Hisn al-Muslim 8",
    "thumb": "Dua for Someone in New Clothes",
    "caption": "Dua for Someone in New Clothes | Hisn al-Muslim 8\n\nDua for Someone in New Clothes (Hisn al-Muslim 8). Save this dua for later:\nWear anew, live commendably and die a shaheed.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #dailyduas"
-  },
-  {
-   "id": "w6_12_mid",
-   "kind": "mid",
-   "when": "2026-12-23T19:00:00",
-   "entries": [
-    23
-   ],
-   "page_titles": [
-    "Dua After the Adhan"
-   ],
-   "yt_title": "Dua After the Adhan | Arabic, Transliteration & English",
-   "thumb": "Dua After the Adhan",
-   "caption": "Dua After the Adhan | Arabic, Transliteration & English\n\nIn this video you will learn:\n- Dua After the Adhan (Hisn al-Muslim 23)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #wudu",
-   "names": [
-    "Dua After the Adhan"
-   ]
-  },
-  {
-   "id": "w6_13_short",
-   "kind": "short",
-   "when": "2026-12-24T08:00:00",
-   "entries": [
-    13
-   ],
-   "page_titles": [
-    "Dua After Wudu"
-   ],
-   "yt_title": "Dua After Wudu | Hisn al-Muslim 13",
-   "thumb": "Dua After Wudu",
-   "caption": "Dua After Wudu | Hisn al-Muslim 13\n\nDua After Wudu (Hisn al-Muslim 13). Learn this dua from the Sunnah:\nI bear witness that none has the right to be worshipped except Allah, alone without partner, and I bear witness that Muhammad is His slave and Messenger.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #wudu"
   },
   {
    "id": "w6_14_mid",
@@ -1771,241 +1747,154 @@
   {
    "id": "w7_01_short",
    "kind": "short",
-   "when": "2026-12-25T08:00:00",
+   "when": "2026-12-25T19:00:00",
    "entries": [
-    36
+    250
    ],
    "page_titles": [
-    "Dhikr in Ruku"
+    "Seeking Forgiveness"
    ],
-   "yt_title": "Dhikr in Ruku | Hisn al-Muslim 36",
-   "thumb": "Dhikr in Ruku",
-   "caption": "Dhikr in Ruku | Hisn al-Muslim 36\n\nDhikr in Ruku (Hisn al-Muslim 36). Make this dua part of your day:\nO Allah, unto You I have bowed, and in You I have believed, and to You I have submitted. My hearing, sight, mind, bones, tendons and what my feet carry are humbled before You.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah"
+   "yt_title": "Seeking Forgiveness | Hisn al-Muslim 250",
+   "thumb": "Seeking Forgiveness",
+   "caption": "Seeking Forgiveness | Hisn al-Muslim 250\n\nSeeking Forgiveness (Hisn al-Muslim 250). Learn this dua from the Sunnah:\nI seek Allah\u2019s forgiveness, besides whom, none has the right to be worshipped except He, The Ever Living, The Self-Subsisting and Supporter of all, and I turn to Him in repentance.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #dhikr"
   },
   {
    "id": "w7_02_mid",
    "kind": "mid",
-   "when": "2026-12-25T19:00:00",
-   "entries": [
-    58
-   ],
-   "page_titles": [
-    "Dua Before Salam"
-   ],
-   "yt_title": "Dua Before Salam | Arabic, Transliteration & English",
-   "thumb": "Dua Before Salam",
-   "caption": "Dua Before Salam | Arabic, Transliteration & English\n\nIn this video you will learn:\n- Dua Before Salam (Hisn al-Muslim 58)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah",
-   "names": [
-    "Dua Before Salam"
-   ]
-  },
-  {
-   "id": "w7_03_short",
-   "kind": "short",
-   "when": "2026-12-26T08:00:00",
-   "entries": [
-    212
-   ],
-   "page_titles": [
-    "Dua for Someone Travelling"
-   ],
-   "yt_title": "Dua for Someone Travelling | Hisn al-Muslim 212",
-   "thumb": "Dua for Someone Travelling",
-   "caption": "Dua for Someone Travelling | Hisn al-Muslim 212\n\nDua for Someone Travelling (Hisn al-Muslim 212). From Hisn al-Muslim:\nI place your religion, your faithfulness and the ends of your deeds in the trust of Allah.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #travel"
-  },
-  {
-   "id": "w7_04_mid",
-   "kind": "mid",
    "when": "2026-12-26T19:00:00",
    "entries": [
-    70
+    100
    ],
    "page_titles": [
-    "The Three Quls After Salah"
+    "Ayat al-Kursi Before Sleeping"
    ],
-   "yt_title": "The Three Quls After Salah | Arabic, Transliteration & English",
-   "thumb": "The Three Quls After Salah",
-   "caption": "The Three Quls After Salah | Arabic, Transliteration & English\n\nDuas in this video:\n- The Three Quls After Salah (Hisn al-Muslim 70)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah",
+   "yt_title": "Ayat al-Kursi Before Sleeping | Arabic, Transliteration & English",
+   "thumb": "Ayat al-Kursi Before Sleeping",
+   "caption": "Ayat al-Kursi Before Sleeping | Arabic, Transliteration & English\n\nIn this video you will learn:\n- Ayat al-Kursi Before Sleeping (Hisn al-Muslim 100)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #sleep",
    "names": [
-    "The Three Quls After Salah"
+    "Ayat al-Kursi Before Sleeping"
    ]
   },
   {
-   "id": "w7_05_short",
-   "kind": "short",
-   "when": "2026-12-27T08:00:00",
-   "entries": [
-    167
-   ],
-   "page_titles": [
-    "Dua When the Wind Blows"
-   ],
-   "yt_title": "Dua When the Wind Blows | Hisn al-Muslim 167",
-   "thumb": "Dua When the Wind Blows",
-   "caption": "Dua When the Wind Blows | Hisn al-Muslim 167\n\nDua When the Wind Blows (Hisn al-Muslim 167). Learn this dua from the Sunnah:\nO Allah, I ask You for it\u2019s goodness, the good within it, and the good it was sent with, and I take refuge with You from it\u2019s evil, the evil within it, and from the evil it was sent with.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #rain"
-  },
-  {
-   "id": "w7_06_long",
+   "id": "w7_03_long",
    "kind": "long",
    "when": "2026-12-27T19:00:00",
    "entries": [
-    126,
-    127,
-    128,
-    129,
-    130,
-    131,
-    132,
-    134,
-    135,
-    138,
-    203,
-    205,
-    245,
-    247
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
    ],
-   "title": "Duas for Protection",
-   "cat": "Protection",
-   "thumb": "Duas for Protection",
+   "title": "Duas of Salah",
+   "cat": "Duas in Salah",
+   "thumb": "Duas of Salah",
    "page_titles": [
-    "Dua When Facing a Powerful Enemy (1)",
-    "Dua When Facing a Powerful Enemy (2)",
-    "Dua When Facing a Powerful Enemy (3)",
-    "Dua Against Oppression (1)",
-    "Dua Against Oppression (2)",
-    "Dua Against an Enemy",
-    "Dua When You Fear People's Harm",
-    "Dua for Doubts in Faith (1)",
-    "Dua for Doubts in Faith (2)",
-    "Dua Against Shaytan's Whispers",
-    "Dua for Protection from Shirk",
-    "Dua Against Bad Omens",
-    "Dua When You Feel Afraid",
-    "Dua Against the Devil's Plots"
+    "Opening Dua of Salah (1)",
+    "Opening Dua of Salah (2)",
+    "Opening Dua of Salah (3)",
+    "Opening Dua of Salah (4)",
+    "Opening Dua of Salah (5)",
+    "Opening Dua of Salah (6)",
+    "Dhikr in Ruku (1)",
+    "Dhikr in Ruku (2)",
+    "Dhikr in Ruku (3)",
+    "Dhikr in Ruku (4)",
+    "Dhikr in Ruku (5)",
+    "Dhikr Rising from Ruku (1)",
+    "Dhikr Rising from Ruku (2)",
+    "Dhikr Rising from Ruku (3)",
+    "Dua in Sujood (1)",
+    "Dua in Sujood (2)",
+    "Dua in Sujood (3)",
+    "Dua in Sujood (4)",
+    "Dua in Sujood (5)",
+    "Dua in Sujood (6)",
+    "Dua in Sujood (7)",
+    "Dua Between the Two Sajdahs (1)",
+    "Dua Between the Two Sajdahs (2)",
+    "Dua of Sajdah Tilawah"
    ]
   },
   {
-   "id": "w7_07_short",
+   "id": "w7_04_short",
    "kind": "short",
-   "when": "2026-12-28T08:00:00",
-   "entries": [
-    188
-   ],
-   "page_titles": [
-    "Dua When Sneezing"
-   ],
-   "yt_title": "Dua When Sneezing | Hisn al-Muslim 188",
-   "thumb": "Dua When Sneezing",
-   "caption": "Dua When Sneezing | Hisn al-Muslim 188\n\nDua When Sneezing (Hisn al-Muslim 188). A dua every Muslim should know:\nAll praise is for Allah. May Allah have mercy on you. May Allah guide you and set your affairs right.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #adab"
-  },
-  {
-   "id": "w7_08_mid",
-   "kind": "mid",
    "when": "2026-12-28T19:00:00",
    "entries": [
-    209
+    231
    ],
    "page_titles": [
-    "Dua for Entering the Market"
+    "How to Praise Another Muslim"
    ],
-   "yt_title": "Dua for Entering the Market | Arabic, Transliteration & English",
-   "thumb": "Dua for Entering the Market",
-   "caption": "Dua for Entering the Market | Arabic, Transliteration & English\n\nDuas in this video:\n- Dua for Entering the Market (Hisn al-Muslim 209)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #travel",
-   "names": [
-    "Dua for Entering the Market"
-   ]
+   "yt_title": "How to Praise Another Muslim | Hisn al-Muslim 231",
+   "thumb": "How to Praise Another Muslim",
+   "caption": "How to Praise Another Muslim | Hisn al-Muslim 231\n\nHow to Praise Another Muslim (Hisn al-Muslim 231). From Hisn al-Muslim:\nI consider so-and-so [to be\u2026], and Allah is his Reckoner. I do not declare anyone pure before Allah.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #adab"
   },
   {
-   "id": "w7_09_short",
-   "kind": "short",
-   "when": "2026-12-29T08:00:00",
-   "entries": [
-    146
-   ],
-   "page_titles": [
-    "Dua to Protect Your Children"
-   ],
-   "yt_title": "Dua to Protect Your Children | Hisn al-Muslim 146",
-   "thumb": "Dua to Protect Your Children",
-   "caption": "Dua to Protect Your Children | Hisn al-Muslim 146\n\nDua to Protect Your Children (Hisn al-Muslim 146). Make this dua part of your day:\nI commend you two to the protection of Allah\u2019s perfect words from every devil, vermin, and every evil eye.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #family"
-  },
-  {
-   "id": "w7_10_mid",
+   "id": "w7_05_mid",
    "kind": "mid",
    "when": "2026-12-29T19:00:00",
    "entries": [
-    90
+    80
    ],
    "page_titles": [
     "Morning & Evening Adhkar"
    ],
    "yt_title": "Morning & Evening Adhkar | Arabic, Transliteration & English",
    "thumb": "Morning & Evening Adhkar",
-   "caption": "Morning & Evening Adhkar | Arabic, Transliteration & English\n\nWhat you will hear:\n- Morning & Evening Adhkar (Hisn al-Muslim 90)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #adhkar",
+   "caption": "Morning & Evening Adhkar | Arabic, Transliteration & English\n\nDuas in this video:\n- Morning & Evening Adhkar (Hisn al-Muslim 80)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #adhkar",
    "names": [
     "Morning & Evening Adhkar"
    ]
   },
   {
-   "id": "w7_11_short",
+   "id": "w7_06_short",
    "kind": "short",
-   "when": "2026-12-30T08:00:00",
-   "entries": [
-    264
-   ],
-   "page_titles": [
-    "The Best Words of Dhikr"
-   ],
-   "yt_title": "The Best Words of Dhikr | Hisn al-Muslim 264",
-   "thumb": "The Best Words of Dhikr",
-   "caption": "The Best Words of Dhikr | Hisn al-Muslim 264\n\nThe Best Words of Dhikr (Hisn al-Muslim 264). Make this dua part of your day:\nAll praise is for Allah. There is no deity worthy of worship except Allah.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #dhikr"
-  },
-  {
-   "id": "w7_12_mid",
-   "kind": "mid",
    "when": "2026-12-30T19:00:00",
    "entries": [
-    25
+    174
    ],
    "page_titles": [
-    "Dua After the Adhan"
+    "Dua for the Rain to Stop"
    ],
-   "yt_title": "Dua After the Adhan | Arabic, Transliteration & English",
-   "thumb": "Dua After the Adhan",
-   "caption": "Dua After the Adhan | Arabic, Transliteration & English\n\nDuas in this video:\n- Dua After the Adhan (Hisn al-Muslim 25)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #wudu",
-   "names": [
-    "Dua After the Adhan"
-   ]
+   "yt_title": "Dua for the Rain to Stop | Hisn al-Muslim 174",
+   "thumb": "Dua for the Rain to Stop",
+   "caption": "Dua for the Rain to Stop | Hisn al-Muslim 174\n\nDua for the Rain to Stop (Hisn al-Muslim 174). Learn this dua from the Sunnah:\nO Allah, let the rain fall around us and not upon us, O Allah, let it fall on the pastures, hills, valleys and the roots of trees.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #rain"
   },
   {
-   "id": "w7_13_short",
-   "kind": "short",
-   "when": "2026-12-31T08:00:00",
-   "entries": [
-    136
-   ],
-   "page_titles": [
-    "Dua for Paying Off Debt"
-   ],
-   "yt_title": "Dua for Paying Off Debt | Hisn al-Muslim 136",
-   "thumb": "Dua for Paying Off Debt",
-   "caption": "Dua for Paying Off Debt | Hisn al-Muslim 136\n\nDua for Paying Off Debt (Hisn al-Muslim 136). A dua every Muslim should know:\nO Allah, make what is lawful enough for me, as opposed to what is unlawful, and spare me by Your grace, of need of others.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #anxiety"
-  },
-  {
-   "id": "w7_14_mid",
+   "id": "w7_07_mid",
    "kind": "mid",
    "when": "2026-12-31T19:00:00",
    "entries": [
-    103
+    120
    ],
    "page_titles": [
-    "Dua Entrusting Your Soul to Allah"
+    "Dua for Worry and Grief"
    ],
-   "yt_title": "Dua Entrusting Your Soul to Allah | Arabic, Transliteration & English",
-   "thumb": "Dua Entrusting Your Soul to Allah",
-   "caption": "Dua Entrusting Your Soul to Allah | Arabic, Transliteration & English\n\nWhat you will hear:\n- Dua Entrusting Your Soul to Allah (Hisn al-Muslim 103)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #sleep",
+   "yt_title": "Dua for Worry and Grief | Arabic, Transliteration & English",
+   "thumb": "Dua for Worry and Grief",
+   "caption": "Dua for Worry and Grief | Arabic, Transliteration & English\n\nWhat you will hear:\n- Dua for Worry and Grief (Hisn al-Muslim 120)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #anxiety",
    "names": [
-    "Dua Entrusting Your Soul to Allah"
+    "Dua for Worry and Grief"
    ]
   }
  ],

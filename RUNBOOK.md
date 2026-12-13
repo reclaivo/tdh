@@ -2,7 +2,7 @@
 
 Read MIGRATION_GUIDE.md once for the full rules. Short version of the rules that matter in every run:
 accuracy first (skip anything that may be wrong), portrait = one dua only, 16:9 only for the long video (over 5 min),
-2 posts a day (08:00 Short, 19:00 Mid, Sunday 19:00 Long), captions with no emojis, no dashes, max 5 hashtags,
+2 posts a day until 22 Dec 2026 (08:00 Short, 19:00 Mid), then ONE post a day from 23 Dec 2026 at 19:00 (Mon Short, Tue Mid, Wed Short, Thu Mid, Fri Short, Sat Mid, Sunday Long). Sunday 19:00 is always the Long. Captions with no emojis, no dashes, max 5 hashtags,
 title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "JazakAllah". Never touch The Quran Sounds.
 
 ## 0. Setup

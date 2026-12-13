@@ -143,3 +143,6 @@ videos stay in the old account's chat uploads and are not needed by the engine.
 - `RUNBOOK.md`: the steps for each twice-weekly run with Buffer.
 - `SCHEDULED_TASK_PROMPT.txt`: paste this as the scheduled task in the new account.
 - `docs/OLD_RUNBOOK_PUBLER.md`: the old Publer/Zapier runbook, for reference only.
+
+## Posting rate change (13 Dec 2026, owner's instruction)
+From 23 Dec 2026 the channel posts ONCE a day at 19:00 UK (see ONCE_FROM in engine/week.py). Posts already scheduled for 18 to 22 Dec stay at 2 a day. With Buffer's 10-per-channel limit, one a day makes the queue last about 10 days instead of 5.

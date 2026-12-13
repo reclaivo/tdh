@@ -9,13 +9,14 @@ TRIAL_LAST_DAY = dt.date(2026, 12, 8)   # Publer trial: 2 posts a day up to and 
 ONE_A_DAY = {0: "short", 1: "mid", 2: "short", 3: "mid", 4: "short", 5: "mid", 6: "long"}  # Mon..Sun, 19:00 UK
 
 
-BUFFER_START = dt.date(2026, 12, 18)   # Buffer takes over from Publer: 2 posts a day from this date, no end date
+BUFFER_START = dt.date(2026, 12, 18)   # Buffer takes over from Publer: 2 posts a day from this date
+ONCE_FROM = dt.date(2026, 12, 23)      # owner (13 Dec 2026): from this date on, ONE post a day at 19:00 UK (Sunday = long), no end date
 
 
 def slots_for(day):
     """[(kind, 'HH:MM')] for one date (UK time). Long video every Sunday evening.
     Buffer (from 18 Dec 2026, permanent): 08:00 Short + 19:00 mid (Sunday 19:00 = long)."""
-    if day <= TRIAL_LAST_DAY or day >= BUFFER_START:
+    if day <= TRIAL_LAST_DAY or BUFFER_START <= day < ONCE_FROM:
         return [("short", "08:00"), ("long" if day.weekday() == 6 else "mid", "19:00")]
     return [(ONE_A_DAY[day.weekday()], "19:00")]
 
