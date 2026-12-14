@@ -41,3 +41,8 @@ title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "Ja
 - BufferTDH allows 10 scheduled posts PER CHANNEL. The weekly long video counts only against YouTube, so YouTube fills first. Schedule a video on all three channels or on none: if YouTube refuses, do not leave it on TikTok and Instagram only.
 - Long video (over 100 MB is refused): upload with upload_asset using `file` name and size, then PUT the file with curl to the returned URL. Post it on YouTube with type regularVideo. No GitHub Pages needed.
 - When the duas run out, start again from dua 1 with a different background clip (MIGRATION_GUIDE section 1 rule 6).
+
+## GitHub does the daily top-up (14 Dec 2026)
+- `.github/workflows/tdh-topup.yml` runs `engine/ci_topup.py` every day at 06:17 UTC with the repo secret BUFFER_API_KEY. It renders, checks, uploads straight to Buffer and schedules the next planned videos until Buffer has no room, marks them in state.json and writes `reports/last_run.md`.
+- Claude runs are the BACKUP: read `reports/last_run.md` first. If the queue is more than 3 days long and the report shows no problems, stop. Otherwise do the normal job below. Claude is also the one who recovers failed posts and re-times slots that ended up in the past (the GitHub job reports those and fails, it never guesses).
+- Never schedule by hand a video that the report says is already scheduled: list the queue first.
