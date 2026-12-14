@@ -1,0 +1,59 @@
+name: TDH top-up
+
+# Daily check of the Buffer queue for The Dua Hour. It does nothing (and costs about a minute) when the queue is full.
+# When there is room it renders the next planned videos, uploads them straight to Buffer and schedules them.
+# Needs the repository secret BUFFER_API_KEY (the key of the tdh@reclaivo.com Buffer account).
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tdh-topup
+  cancel-in-progress: false
+
+jobs:
+  topup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tdh-engine
+
+      - name: Check the Buffer queue
+        id: check
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 engine/ci_topup.py --check
+
+      - name: Install video tools
+        if: steps.check.outputs.work == 'yes'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 libharfbuzz0b
+          pip install pillow
+          python3 -c "from PIL import features; assert features.check('raqm'), 'raqm missing'"
+          sudo mkdir -p /home/claude && sudo chown "$USER" /home/claude
+          bash setup.sh
+
+      - name: Render, upload and schedule
+        if: steps.check.outputs.work == 'yes'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: cd /home/claude/dua_videos && python3 ci_topup.py
+
+      - name: Save state and report
+        if: always() && steps.check.outputs.work == 'yes'
+        run: |
+          git config user.name "The Dua Hour"
+          git config user.email "tdh@reclaivo.com"
+          git add state.json reports || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "GitHub top-up: state and report"
+            git pull --rebase -q
+            git push -q
+          fi
