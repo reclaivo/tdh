@@ -286,6 +286,10 @@ def main():
         shape = "landscape" if v["kind"] == "long" else "portrait"
         path = f"{ROOT}/out_week{week}/{v['id']}_{shape}.mp4"
         try:
+            stock = os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), "stock", os.path.basename(path))
+            if not os.path.exists(path) and os.path.exists(stock):
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                import shutil; shutil.copy(stock, path); log(f"using stored video {os.path.basename(path)} from GitHub")
             if not os.path.exists(path):
                 subprocess.run([sys.executable, "week.py", "render", week, v["id"]], cwd=ROOT, check=True)
                 st = read_state(); v = next(x for x in st["videos"] if x["id"] == v["id"])

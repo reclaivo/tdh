@@ -46,10 +46,6 @@
   146,
   264,
   136,
-  250,
-  231,
-  174,
-  162,
   230,
   232
  ],
@@ -1489,7 +1485,7 @@
   {
    "id": "w6_03_short",
    "kind": "short",
-   "when": "2026-12-19T08:00:00",
+   "when": "2026-12-25T19:00:00",
    "entries": [
     5
    ],
@@ -1506,7 +1502,7 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": false
   },
   {
    "id": "w6_04_mid",
@@ -1536,7 +1532,7 @@
   {
    "id": "w6_05_short",
    "kind": "short",
-   "when": "2026-12-20T08:00:00",
+   "when": "2026-12-28T19:00:00",
    "entries": [
     3
    ],
@@ -1553,7 +1549,7 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": false
   },
   {
    "id": "w6_06_long",
@@ -1629,7 +1625,7 @@
   {
    "id": "w6_07_short",
    "kind": "short",
-   "when": "2026-12-21T08:00:00",
+   "when": "2026-12-30T19:00:00",
    "entries": [
     263
    ],
@@ -1646,7 +1642,7 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": false
   },
   {
    "id": "w6_08_mid",
@@ -1676,7 +1672,7 @@
   {
    "id": "w6_09_short",
    "kind": "short",
-   "when": "2026-12-22T08:00:00",
+   "when": "2027-01-01T19:00:00",
    "entries": [
     51
    ],
@@ -1693,7 +1689,7 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": false
   },
   {
    "id": "w6_10_mid",
@@ -1758,20 +1754,6 @@
    "names": [
     "Sayyid al-Istighfar"
    ]
-  },
-  {
-   "id": "w7_01_short",
-   "kind": "short",
-   "when": "2026-12-25T19:00:00",
-   "entries": [
-    250
-   ],
-   "page_titles": [
-    "Seeking Forgiveness"
-   ],
-   "yt_title": "Seeking Forgiveness | Hisn al-Muslim 250",
-   "thumb": "Seeking Forgiveness",
-   "caption": "Seeking Forgiveness | Hisn al-Muslim 250\n\nSeeking Forgiveness (Hisn al-Muslim 250). Learn this dua from the Sunnah:\nI seek Allah’s forgiveness, besides whom, none has the right to be worshipped except He, The Ever Living, The Self-Subsisting and Supporter of all, and I turn to Him in repentance.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #dhikr"
   },
   {
    "id": "w7_02_mid",
@@ -1851,20 +1833,6 @@
    ]
   },
   {
-   "id": "w7_04_short",
-   "kind": "short",
-   "when": "2026-12-28T19:00:00",
-   "entries": [
-    231
-   ],
-   "page_titles": [
-    "How to Praise Another Muslim"
-   ],
-   "yt_title": "How to Praise Another Muslim | Hisn al-Muslim 231",
-   "thumb": "How to Praise Another Muslim",
-   "caption": "How to Praise Another Muslim | Hisn al-Muslim 231\n\nHow to Praise Another Muslim (Hisn al-Muslim 231). From Hisn al-Muslim:\nI consider so-and-so [to be…], and Allah is his Reckoner. I do not declare anyone pure before Allah.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #adab"
-  },
-  {
    "id": "w7_05_mid",
    "kind": "mid",
    "when": "2026-12-29T19:00:00",
@@ -1882,20 +1850,6 @@
    ]
   },
   {
-   "id": "w7_06_short",
-   "kind": "short",
-   "when": "2026-12-30T19:00:00",
-   "entries": [
-    174
-   ],
-   "page_titles": [
-    "Dua for the Rain to Stop"
-   ],
-   "yt_title": "Dua for the Rain to Stop | Hisn al-Muslim 174",
-   "thumb": "Dua for the Rain to Stop",
-   "caption": "Dua for the Rain to Stop | Hisn al-Muslim 174\n\nDua for the Rain to Stop (Hisn al-Muslim 174). Learn this dua from the Sunnah:\nO Allah, let the rain fall around us and not upon us, O Allah, let it fall on the pastures, hills, valleys and the roots of trees.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #rain"
-  },
-  {
    "id": "w7_07_mid",
    "kind": "mid",
    "when": "2026-12-31T19:00:00",
@@ -1911,20 +1865,6 @@
    "names": [
     "Dua for Worry and Grief"
    ]
-  },
-  {
-   "id": "w8_01_short",
-   "kind": "short",
-   "when": "2027-01-01T19:00:00",
-   "entries": [
-    162
-   ],
-   "page_titles": [
-    "Dua for the Bereaved"
-   ],
-   "yt_title": "Dua for the Bereaved | Hisn al-Muslim 162",
-   "thumb": "Dua for the Bereaved",
-   "caption": "Dua for the Bereaved | Hisn al-Muslim 162\n\nDua for the Bereaved (Hisn al-Muslim 162). Recite this and share the reward:\nIndeed, to Allah belongs what He has taken, and to Him belongs what He has given. Everything with Him has an appointed term. So let her be patient and seek Allah’s reward.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #shifa"
   },
   {
    "id": "w8_02_mid",

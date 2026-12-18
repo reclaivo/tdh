@@ -46,3 +46,9 @@ title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "Ja
 - `.github/workflows/tdh-topup.yml` runs `engine/ci_topup.py` every day at 06:17 UTC with the repo secret BUFFER_API_KEY. It renders, checks, uploads straight to Buffer and schedules the next planned videos until Buffer has no room, marks them in state.json and writes `reports/last_run.md`.
 - Claude runs are the BACKUP: read `reports/last_run.md` first. If the queue is more than 3 days long and the report shows no problems, stop. Otherwise do the normal job below. Claude is also the one who recovers failed posts and re-times slots that ended up in the past (the GitHub job reports those and fails, it never guesses).
 - Never schedule by hand a video that the report says is already scheduled: list the queue first.
+
+## Weekly Claude, daily GitHub (18 Dec 2026)
+- ONCE A DAY on all platforms: 19:00 UK, Short, Mid, Short, Mid, Short, Mid, then Sunday Long (YouTube only). 18 to 23 Dec were already queued; the extra 08:00 posts were removed and their videos kept in `stock/` (GitHub) and retimed.
+- GitHub does ALL top-ups, daily, with no Claude usage (`.github/workflows/tdh-topup.yml`, also runs when state.json is pushed). It uses `stock/<file>.mp4` before rendering, so saved videos are reused.
+- Claude runs ONLY Friday night (main) and Saturday late morning (backup). Both read `reports/last_run.md` first and stop if: no problems and the queue is longer than 3 days. Otherwise: recover failed posts, re-time past slots, fix the GitHub job. Claude never renders or tops up if GitHub is healthy.
+- Buffer allows 10 scheduled posts per channel, so the queue holds about 10 days. GitHub refills one slot per day as posts publish.

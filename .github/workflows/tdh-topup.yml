@@ -6,6 +6,9 @@ name: TDH top-up
 on:
   schedule:
     - cron: "17 6 * * *"
+  push:
+    branches: [tdh-engine]
+    paths: [state.json]
   workflow_dispatch:
 
 permissions:
