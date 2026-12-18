@@ -21,6 +21,31 @@ def slots_for(day):
     return [(ONE_A_DAY[day.weekday()], "19:00")]
 
 
+def companion(st, rng, E, week_used, items, long_id, when):
+    """Owner rule (18 Dec 2026): on the day of the long video YouTube gets only the long, but TikTok and Instagram
+    still get a normal Short at the same time. The companion is a portrait Short for those two channels only."""
+    cid = long_id.replace("_long", "c_short")
+    if any(v["id"] == cid for v in st["videos"] + items):
+        return
+    e = pick_short(st, rng, E, week_used)[0]; m = meta_short(e, rng); week_used.add(e["n"])
+    items.append(dict(id=cid, kind="short", when=when, entries=[e["n"]], page_titles=[e["name"]],
+                      channels=["tiktok", "instagram"], **m))
+
+
+def add_companions():
+    """Give every long video that has no companion Short one (used for weeks planned before the rule)."""
+    st = load_state(); E = all_entries(); rng = random.Random(77)
+    items = []
+    for v in list(st["videos"]):
+        if v["kind"] == "long" and v["when"] >= "2026-12-18":
+            week = int(v["id"].split("_")[0][1:])
+            used = {n for x in st["videos"] for n in x["entries"]}
+            companion(st, rng, E, used, items, v["id"], v["when"])
+    st["videos"] += items; save_state(st)
+    for it in items:
+        print(it["id"], it["when"], it["entries"], it.get("thumb"))
+
+
 def plan(week, start):
     st = load_state(); E = all_entries(); rng = random.Random(1000 + week)
     d0 = dt.date.fromisoformat(start)
@@ -52,6 +77,7 @@ def plan(week, start):
             title, cat, g = lt, lc, lg
             items.append(dict(id=vid, kind=kind, when=when, entries=[x["n"] for x in g], title=title, cat=cat,
                               thumb=title, page_titles=numbered([x["name"] for x in g])))
+            companion(st, rng, E, week_used, items, vid, when)
     st["videos"] += items; save_state(st)
     for it in items:
         print(it["id"], it["when"], it["entries"], it.get("thumb"))
@@ -80,7 +106,9 @@ def render(week, ids):
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "plan":
+    if sys.argv[1] == "companions":
+        add_companions()
+    elif sys.argv[1] == "plan":
         plan(int(sys.argv[2]), sys.argv[3])
     else:
         render(int(sys.argv[2]), sys.argv[3:])

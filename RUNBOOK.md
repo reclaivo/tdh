@@ -58,3 +58,6 @@ title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "Ja
 ## Learned 18 Dec 2026
 - YouTube (Buffer) allows ONE post per day per channel. A second post on the same day fails with "daily posting limit reached". Never schedule two posts on one day. The 18 Dec 19:00 post failed for this reason; it is re-queued as w6_02_mid_yt (YouTube only, 8 Jan 2027).
 - Long videos are now bitrate capped by length so they stay under 100 MB (a 12 minute long went over before).
+
+## Long video days (owner rule, 18 Dec 2026)
+- On the day of the long video (Sunday 19:00) YouTube gets ONLY the long video. TikTok and Instagram still get a normal portrait Short at 19:00 that day (companion entry `wN_NNc_short` with `channels: [tiktok, instagram]`). The planner (`week.py plan`) creates the companion automatically; `week.py companions` adds missing ones. CI honours `channels`.
