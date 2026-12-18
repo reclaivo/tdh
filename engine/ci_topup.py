@@ -50,6 +50,8 @@ def iso(d):
 
 
 def targets(v):
+    if v.get("channels"):
+        return v["channels"]
     return ["youtube"] if v["kind"] == "long" else ["youtube", "tiktok", "instagram"]
 
 

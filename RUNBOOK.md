@@ -54,3 +54,7 @@ title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "Ja
 - Buffer allows 10 scheduled posts per channel, so the queue holds about 10 days. GitHub refills one slot per day as posts publish.
 
 - Echo reduced slightly on 18 Dec 2026 (owner request): video2.py ECHO is now the "softer" preset (between medium and strong). Applies to videos rendered from now on; videos already in Buffer or stock/ are unchanged. Do not raise it again unless asked.
+
+## Learned 18 Dec 2026
+- YouTube (Buffer) allows ONE post per day per channel. A second post on the same day fails with "daily posting limit reached". Never schedule two posts on one day. The 18 Dec 19:00 post failed for this reason; it is re-queued as w6_02_mid_yt (YouTube only, 8 Jan 2027).
+- Long videos are now bitrate capped by length so they stay under 100 MB (a 12 minute long went over before).

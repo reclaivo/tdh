@@ -106,7 +106,10 @@ def make_video(fmt, entries, out, rng, thumb_title, page_titles, crf=21, avoid_c
     fc.append(f"{''.join(amb)}amix=inputs={len(amb)}:normalize=0[amb]" if len(amb) > 1 else f"{amb[0]}anull[amb]")
     fc.append(f"[0:a][amb]amix=inputs=2:normalize=0:duration=first,afade=in:d=0.3,afade=out:st={total-1.5:.2f}:d=1.5[a]")
     enc = list(ENC); enc[enc.index("-crf") + 1] = str(crf)
-    cap = "1250k" if total > 300 else "5M"   # keeps long videos under ~95 MB, the hosting limit
+    if total > 300:   # keep long videos near 90 MB whatever their length (hosting limit is 100 MB)
+        cap = f"{max(500, min(1250, int(90e6 * 8 / total / 1000) - 170))}k"
+    else:
+        cap = "5M"
     enc += ["-maxrate", cap, "-bufsize", str(int(cap[:-1]) * 2) + cap[-1]]
     cmd += ["-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", *enc,
             "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
