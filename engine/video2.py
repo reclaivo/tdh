@@ -8,9 +8,10 @@ ECHO_PRESETS = {
     "off": "",
     "light": "aecho=0.85:0.8:70|140:0.22|0.12",
     "medium": "aecho=0.85:0.85:90|180|270:0.32|0.2|0.1",
+    "softer": "aecho=0.8:0.88:100|200|300|400:0.38|0.27|0.18|0.1",  # between medium and strong
     "strong": "aecho=0.8:0.9:110|220|330|440|550:0.45|0.33|0.23|0.15|0.09",
 }
-ECHO = ECHO_PRESETS["strong"]  # owner chose stronger than medium (27 Nov)
+ECHO = ECHO_PRESETS["softer"]  # 18 Dec 2026: owner asked to reduce the echo slightly (was "strong", chosen 27 Nov)
 
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", "30"]
 

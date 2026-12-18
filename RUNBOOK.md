@@ -52,3 +52,5 @@ title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "Ja
 - GitHub does ALL top-ups, daily, with no Claude usage (`.github/workflows/tdh-topup.yml`, also runs when state.json is pushed). It uses `stock/<file>.mp4` before rendering, so saved videos are reused.
 - Claude runs ONLY Friday night (main) and Saturday late morning (backup). Both read `reports/last_run.md` first and stop if: no problems and the queue is longer than 3 days. Otherwise: recover failed posts, re-time past slots, fix the GitHub job. Claude never renders or tops up if GitHub is healthy.
 - Buffer allows 10 scheduled posts per channel, so the queue holds about 10 days. GitHub refills one slot per day as posts publish.
+
+- Echo reduced slightly on 18 Dec 2026 (owner request): video2.py ECHO is now the "softer" preset (between medium and strong). Applies to videos rendered from now on; videos already in Buffer or stock/ are unchanged. Do not raise it again unless asked.
