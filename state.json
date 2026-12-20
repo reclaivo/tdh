@@ -1925,7 +1925,15 @@
    "caption": "Morning & Evening Adhkar | Arabic, Transliteration & English\n\nDuas in this video:\n- Morning & Evening Adhkar (Hisn al-Muslim 80)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #adhkar",
    "names": [
     "Morning & Evening Adhkar"
-   ]
+   ],
+   "files": {
+    "portrait": "/home/claude/dua_videos/out_week7/w7_05_mid_portrait.mp4"
+   },
+   "T": 43.9,
+   "starts": [
+    0.0
+   ],
+   "scheduled": true
   },
   {
    "id": "w7_07_mid",
@@ -2191,7 +2199,8 @@
    "d0b3b710-2266-157183287_medium.mp4"
   ],
   "80": [
-   "6c28aaae-371424_medium.mp4"
+   "6c28aaae-371424_medium.mp4",
+   "358693_medium.mp4"
   ],
   "81": [
    "ffe90e78-152740-803732906_medium.mp4"
