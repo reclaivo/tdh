@@ -1645,7 +1645,7 @@
    "starts": [
     0.0
    ],
-   "scheduled": false
+   "scheduled": true
   },
   {
    "id": "w6_08_mid",
