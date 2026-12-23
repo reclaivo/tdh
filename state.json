@@ -50,7 +50,11 @@
   232,
   154,
   131,
-  135
+  135,
+  177,
+  246,
+  184,
+  65
  ],
  "used_mid": [
   1,
@@ -100,7 +104,10 @@
   120,
   67,
   30,
-  111
+  111,
+  40,
+  206,
+  129
  ],
  "used_long_cats": [
   "Duas Before Sleeping",
@@ -109,7 +116,8 @@
   "Duas for Anxiety, Worry and Hardship",
   "Duas for Protection",
   "Duas of Salah",
-  "Duas for Travel"
+  "Duas for Travel",
+  "Daily Life Duas from Waking Up to Leaving Home"
  ],
  "videos": [
   {
@@ -1692,7 +1700,7 @@
    "starts": [
     0.0
    ],
-   "scheduled": false
+   "scheduled": true
   },
   {
    "id": "w6_10_mid",
@@ -2170,6 +2178,173 @@
    "yt_title": "Dua for Doubts in Faith | Hisn al-Muslim 135",
    "thumb": "Dua for Doubts in Faith",
    "caption": "Dua for Doubts in Faith | Hisn al-Muslim 135\n\nDua for Doubts in Faith (Hisn al-Muslim 135). Learn this dua from the Sunnah:\nHe is the First and the Last, the Manifest and the Hidden, and He has full knowledge of everything.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #protection"
+  },
+  {
+   "id": "w9_01_mid",
+   "kind": "mid",
+   "when": "2027-01-09T19:00:00",
+   "entries": [
+    40
+   ],
+   "page_titles": [
+    "Dhikr Rising from Ruku"
+   ],
+   "yt_title": "Dhikr Rising from Ruku | Arabic, Transliteration & English",
+   "thumb": "Dhikr Rising from Ruku",
+   "caption": "Dhikr Rising from Ruku | Arabic, Transliteration & English\n\nDuas in this video:\n- Dhikr Rising from Ruku (Hisn al-Muslim 40)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah",
+   "names": [
+    "Dhikr Rising from Ruku"
+   ]
+  },
+  {
+   "id": "w9_02_long",
+   "kind": "long",
+   "when": "2027-01-10T19:00:00",
+   "entries": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23
+   ],
+   "title": "Daily Life Duas from Waking Up to Leaving Home",
+   "cat": "Waking & Daily Life",
+   "thumb": "Daily Life Duas from Waking Up to Leaving Home",
+   "page_titles": [
+    "Dua When Waking Up (1)",
+    "Dua When Waking Up (2)",
+    "Dua When Waking Up (3)",
+    "Dua When Waking Up (4)",
+    "Dua When Getting Dressed",
+    "Dua for Wearing New Clothes",
+    "Dua for Someone in New Clothes (1)",
+    "Dua for Someone in New Clothes (2)",
+    "Dua When Undressing",
+    "Dua for Entering the Restroom",
+    "Dua for Leaving the Restroom",
+    "Dua Before Wudu",
+    "Dua After Wudu (1)",
+    "Dua After Wudu (2)",
+    "Dua After Wudu (3)",
+    "Dua for Leaving the Home (1)",
+    "Dua for Leaving the Home (2)",
+    "Dua for Entering the Home",
+    "Dua for Entering the Masjid",
+    "Dua for Leaving the Masjid",
+    "Dua After the Adhan (1)",
+    "Dua After the Adhan (2)"
+   ]
+  },
+  {
+   "id": "w9_02c_short",
+   "kind": "short",
+   "when": "2027-01-10T19:00:00",
+   "entries": [
+    177
+   ],
+   "page_titles": [
+    "Dua for Breaking the Fast"
+   ],
+   "channels": [
+    "tiktok",
+    "instagram"
+   ],
+   "yt_title": "Dua for Breaking the Fast | Hisn al-Muslim 177",
+   "thumb": "Dua for Breaking the Fast",
+   "caption": "Dua for Breaking the Fast | Hisn al-Muslim 177\n\nDua for Breaking the Fast (Hisn al-Muslim 177). Learn this dua from the Sunnah:\nO Allah, I ask You by Your mercy which envelopes all things, that You forgive me.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #ramadan"
+  },
+  {
+   "id": "w9_03_short",
+   "kind": "short",
+   "when": "2027-01-11T19:00:00",
+   "entries": [
+    246
+   ],
+   "page_titles": [
+    "Dua When Sacrificing an Animal"
+   ],
+   "yt_title": "Dua When Sacrificing an Animal | Hisn al-Muslim 246",
+   "thumb": "Dua When Sacrificing an Animal",
+   "caption": "Dua When Sacrificing an Animal | Hisn al-Muslim 246\n\nDua When Sacrificing an Animal (Hisn al-Muslim 246). Make this dua part of your day:\nIn the name of Allah, and Allah is the greatest. O Allah, it is from You and belongs to You, O Allah, accept this from me.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #hajj"
+  },
+  {
+   "id": "w9_04_mid",
+   "kind": "mid",
+   "when": "2027-01-12T19:00:00",
+   "entries": [
+    206
+   ],
+   "page_titles": [
+    "Dua for Riding a Vehicle"
+   ],
+   "yt_title": "Dua for Riding a Vehicle | Arabic, Transliteration & English",
+   "thumb": "Dua for Riding a Vehicle",
+   "caption": "Dua for Riding a Vehicle | Arabic, Transliteration & English\n\nDuas in this video:\n- Dua for Riding a Vehicle (Hisn al-Muslim 206)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #travel",
+   "names": [
+    "Dua for Riding a Vehicle"
+   ]
+  },
+  {
+   "id": "w9_05_short",
+   "kind": "short",
+   "when": "2027-01-13T19:00:00",
+   "entries": [
+    184
+   ],
+   "page_titles": [
+    "Dua for Your Iftar Host"
+   ],
+   "yt_title": "Dua for Your Iftar Host | Hisn al-Muslim 184",
+   "thumb": "Dua for Your Iftar Host",
+   "caption": "Dua for Your Iftar Host | Hisn al-Muslim 184\n\nDua for Your Iftar Host (Hisn al-Muslim 184). A dua every Muslim should know:\nMay the fasting break their fast in your home, and may the dutiful and pious eat your food, and may the angles send prayers upon you.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #ramadan"
+  },
+  {
+   "id": "w9_06_mid",
+   "kind": "mid",
+   "when": "2027-01-14T19:00:00",
+   "entries": [
+    129
+   ],
+   "page_titles": [
+    "Dua Against Oppression"
+   ],
+   "yt_title": "Dua Against Oppression | Arabic, Transliteration & English",
+   "thumb": "Dua Against Oppression",
+   "caption": "Dua Against Oppression | Arabic, Transliteration & English\n\nIn this video you will learn:\n- Dua Against Oppression (Hisn al-Muslim 129)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #protection",
+   "names": [
+    "Dua Against Oppression"
+   ]
+  },
+  {
+   "id": "w9_07_short",
+   "kind": "short",
+   "when": "2027-01-15T19:00:00",
+   "entries": [
+    65
+   ],
+   "page_titles": [
+    "Dua Before Salam"
+   ],
+   "yt_title": "Dua Before Salam | Hisn al-Muslim 65",
+   "thumb": "Dua Before Salam",
+   "caption": "Dua Before Salam | Hisn al-Muslim 65\n\nDua Before Salam (Hisn al-Muslim 65). Learn this dua from the Sunnah:\nO Allah, I ask You, as I bear witness that You are Allah, none has the right to be worshipped except You, The One, AS-Samad Who begets not nor was He begotten and there is none like unto Him.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah"
   }
  ],
  "clips_used": {
