@@ -2025,7 +2025,40 @@
     "Traveller's Dua at Dawn",
     "Dua When Stopping on a Journey",
     "Dua When Returning from a Journey"
-   ]
+   ],
+   "files": {
+    "landscape": "/home/claude/dua_videos/out_week8/w8_03_long_landscape.mp4"
+   },
+   "T": 343.6,
+   "starts": [
+    0.0,
+    59.5,
+    140.1,
+    188.3,
+    220.6,
+    224.5,
+    233.4,
+    244.2,
+    258.6,
+    284.2,
+    295.1
+   ],
+   "yt_title": "Duas for Travel | 6 Minutes of Authentic Duas | Hisn al-Muslim",
+   "caption": "Duas for Travel from Hisn al-Muslim, with Arabic, transliteration and English translation. 11 authentic duas in about 6 minutes, recited calmly over nature sounds.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nDuas in this video:\n0:00 Dua for Riding a Vehicle\n1:00 Dua for Travelling\n2:20 Dua for Entering a Town\n3:08 Dua for Entering the Market\n3:41 Dua When Your Vehicle Breaks Down\n3:44 Traveller's Dua for Those Left Behind\n3:53 Dua for Someone Travelling (1)\n4:04 Dua for Someone Travelling (2)\n4:19 Traveller's Dua at Dawn\n4:44 Dua When Stopping on a Journey\n4:55 Dua When Returning from a Journey\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\n#dua #islam #hisnulmuslim #theduahour #travel",
+   "names": [
+    "Dua for Riding a Vehicle",
+    "Dua for Travelling",
+    "Dua for Entering a Town",
+    "Dua for Entering the Market",
+    "Dua When Your Vehicle Breaks Down",
+    "Traveller's Dua for Those Left Behind",
+    "Dua for Someone Travelling (1)",
+    "Dua for Someone Travelling (2)",
+    "Traveller's Dua at Dawn",
+    "Dua When Stopping on a Journey",
+    "Dua When Returning from a Journey"
+   ],
+   "scheduled": true
   },
   {
    "id": "w8_04_short",
@@ -2185,7 +2218,15 @@
    ],
    "yt_title": "Dua for Doubts in Faith | Hisn al-Muslim 135",
    "thumb": "Dua for Doubts in Faith",
-   "caption": "Dua for Doubts in Faith | Hisn al-Muslim 135\n\nDua for Doubts in Faith (Hisn al-Muslim 135). Learn this dua from the Sunnah:\nHe is the First and the Last, the Manifest and the Hidden, and He has full knowledge of everything.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #protection"
+   "caption": "Dua for Doubts in Faith | Hisn al-Muslim 135\n\nDua for Doubts in Faith (Hisn al-Muslim 135). Learn this dua from the Sunnah:\nHe is the First and the Last, the Manifest and the Hidden, and He has full knowledge of everything.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #protection",
+   "files": {
+    "portrait": "/home/claude/dua_videos/out_week8/w8_03c_short_portrait.mp4"
+   },
+   "T": 11.8,
+   "starts": [
+    0.0
+   ],
+   "scheduled": true
   },
   {
    "id": "w9_01_mid",
@@ -2425,7 +2466,8 @@
    "24515-343454414_medium.mp4"
   ],
   "208": [
-   "217115_medium.mp4"
+   "217115_medium.mp4",
+   "1d22e46f-22070-325253460_medium.mp4"
   ],
   "51": [
    "140111-774507949_medium.mp4"
@@ -2576,6 +2618,39 @@
   ],
   "67": [
    "163869-828669760_medium.mp4"
+  ],
+  "206": [
+   "169249-840702546_medium.mp4"
+  ],
+  "207": [
+   "24515-343454414_medium.mp4"
+  ],
+  "209": [
+   "ffe90e78-152740-803732906_medium.mp4"
+  ],
+  "210": [
+   "348057_medium.mp4"
+  ],
+  "211": [
+   "16ec9cbc-18420-292228405_medium.mp4"
+  ],
+  "212": [
+   "d8b3b661-6998-197914451_medium.mp4"
+  ],
+  "213": [
+   "217115_medium.mp4"
+  ],
+  "215": [
+   "d69f5c66-345137_medium.mp4"
+  ],
+  "216": [
+   "6c28aaae-371424_medium.mp4"
+  ],
+  "217": [
+   "9fcbab03-110790-688648716_medium.mp4"
+  ],
+  "135": [
+   "1d22e46f-22070-325253460_medium.mp4"
   ]
  },
  "recovered": [
