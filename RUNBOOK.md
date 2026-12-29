@@ -66,3 +66,5 @@ title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "Ja
 - Buffer now refuses NEW automatic YouTube posts on the Free plan ("Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan"). Posts created earlier were still sent normally up to 28 Dec.
 - ci_topup.py now sets `youtube_blocked: true` in state.json the first time it sees this, then keeps scheduling TikTok and Instagram as normal and skips YouTube (videos get `yt_missing: true`, long videos are skipped). It no longer fails every day.
 - If the owner upgrades Buffer (or another YouTube route is set up): set `youtube_blocked` to false in state.json, then post the `yt_missing` videos to YouTube from the next free slots (one post per day per channel).
+
+Update 29 Dec 2026: the YouTube refusal is no longer remembered in state.json. Every run tries YouTube again for the next video; if Buffer refuses, TikTok and Instagram still get scheduled and YouTube is retried on the next run. Buffer's status page says automatic YouTube publishing is off for Free plans because of Google Shorts limits.

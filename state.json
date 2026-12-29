@@ -2152,8 +2152,7 @@
    "starts": [
     0.0
    ],
-   "yt_missing": true,
-   "scheduled": true
+   "scheduled": false
   },
   {
    "id": "w6_02_mid_yt",
@@ -2178,11 +2177,10 @@
    "starts": [
     0.0
    ],
-   "scheduled": true,
+   "scheduled": false,
    "channels": [
     "youtube"
-   ],
-   "yt_missing": true
+   ]
   },
   {
    "id": "w6_06c_short",
@@ -2734,6 +2732,5 @@
   ],
   "next_week_number": 6,
   "next_plan_start": "2026-12-18"
- },
- "youtube_blocked": true
+ }
 }

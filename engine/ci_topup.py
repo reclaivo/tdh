@@ -244,7 +244,7 @@ def main():
         print("scheduled per channel:", counts)
         work = bool(queue) is False or len(queue) < 10          # needs planning
         if queue:
-            ch0 = [c for c in targets(queue[0]) if not (c == "youtube" and st.get("youtube_blocked"))] or ["youtube"]
+            ch0 = targets(queue[0])
             work = work or all(counts[c] < LIMIT for c in ch0)
         set_output(work="yes" if work else "no", reason=f"counts {counts}, planned left {len(queue)}")
         return 0
@@ -277,19 +277,16 @@ def main():
 
     # 2. schedule in time order until Buffer has no room
     warnings = []
+    yt_blocked = False   # per run only: YouTube is tried again on every run
     for v in queue:
-        chans = [c for c in targets(v) if not (c == "youtube" and st.get("youtube_blocked"))]
+        chans = [c for c in targets(v) if not (c == "youtube" and yt_blocked)]
         due = uk_to_utc(v["when"])
         if due <= now + MIN_LEAD:
             problems.append(f"{v['id']} slot {v['when']} UK is already in the past or too close: Claude must re-time the queue")
             break
-        if not chans:   # only YouTube was wanted (long video) and YouTube is blocked: nothing to do, remember it
-            for x in st["videos"]:
-                if x["id"] == v["id"]:
-                    x["scheduled"] = True; x["yt_missing"] = True
-            json.dump(st, open(STATE, "w"), indent=1, ensure_ascii=False)
-            warnings.append(f"{v['id']} is YouTube only and YouTube is blocked: not posted"); continue
-        full = [c for c in chans if counts[c] >= LIMIT]
+        if not chans:   # only YouTube was wanted and YouTube is refused this run: leave it unscheduled, retry next run
+            warnings.append(f"{v['id']} is YouTube only and YouTube is refused this run: retried next run"); continue
+        full = [c for c in chans if counts[c] >= LIMIT and due.strftime("%Y-%m-%dT%H:%M") not in existing.get(c, set())]
         if full:
             log(f"stop: no room on {full} for {v['id']}"); break
         week = v["id"].split("_")[0][1:]
@@ -309,24 +306,23 @@ def main():
                 break
             text, title = build_caption(v)
             asset = "dry" if DRY else upload_file(org, path)
-            ok = True
+            ok = True; yt_failed = False
             for c in chans:
                 if due.strftime("%Y-%m-%dT%H:%M") in existing.get(c, set()):
                     log(f"{v['id']} already on {c}, skipped"); continue
                 try:
                     create_post(c, text, title, iso(due), asset, v["kind"])
                 except Exception as e:
-                    if c == "youtube" and "plan" in str(e).lower():   # Buffer Free plan refuses automatic YouTube posts
-                        st["youtube_blocked"] = True; v["yt_missing"] = True
-                        for x in st["videos"]:
-                            if x["id"] == v["id"]:
-                                x["yt_missing"] = True
-                        problems.append(f"YouTube is blocked by Buffer: {e}")
+                    if c == "youtube" and "plan" in str(e).lower():   # Buffer refuses automatic YouTube posts right now
+                        yt_blocked = True; yt_failed = True
+                        warnings.append(f"YouTube refused by Buffer for {v['id']}: {e}")
                         continue
                     raise
                 counts[c] += 1
             if DRY:
                 break
+            if yt_failed:   # TikTok and Instagram are done, YouTube is retried next run (existing slots are skipped)
+                continue
             for x in st["videos"]:
                 if x["id"] == v["id"]:
                     x["scheduled"] = True
@@ -347,7 +343,7 @@ def main():
     rep = [f"# Last GitHub top-up: {now:%Y-%m-%d %H:%M} UTC", "",
            f"- Scheduled this run: {len(done)}", *[f"  - {d}" for d in done],
            f"- Posts held before: {before}", f"- Posts held now: {counts}", f"- Last scheduled post per channel: {last}",
-           f"- YouTube blocked by Buffer plan: {bool(st.get('youtube_blocked'))}",
+           f"- YouTube refused by Buffer this run: {yt_blocked}",
            *[f"- Note: {w}" for w in warnings],
            f"- Problems: {'none' if not problems else ''}", *[f"  - {p}" for p in problems], "", "## Log", *[f"    {l}" for l in LOG]]
     if not DRY:
