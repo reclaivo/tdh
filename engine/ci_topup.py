@@ -245,7 +245,7 @@ def main():
         work = bool(queue) is False or len(queue) < 10          # needs planning
         if queue:
             ch0 = targets(queue[0])
-            work = work or all(counts[c] < LIMIT for c in ch0)
+            work = work or any(counts[c] < LIMIT for c in ch0)
         set_output(work="yes" if work else "no", reason=f"counts {counts}, planned left {len(queue)}")
         return 0
 
