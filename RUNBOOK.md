@@ -61,3 +61,8 @@ title on line 1 (max 95 chars, unique), the tdh@reclaivo.com line always, no "Ja
 
 ## Long video days (owner rule, 18 Dec 2026)
 - On the day of the long video (Sunday 19:00) YouTube gets ONLY the long video. TikTok and Instagram still get a normal portrait Short at 19:00 that day (companion entry `wN_NNc_short` with `channels: [tiktok, instagram]`). The planner (`week.py plan`) creates the companion automatically; `week.py companions` adds missing ones. CI honours `channels`.
+
+## YouTube blocked on the Buffer Free plan (29 Dec 2026)
+- Buffer now refuses NEW automatic YouTube posts on the Free plan ("Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan"). Posts created earlier were still sent normally up to 28 Dec.
+- ci_topup.py now sets `youtube_blocked: true` in state.json the first time it sees this, then keeps scheduling TikTok and Instagram as normal and skips YouTube (videos get `yt_missing: true`, long videos are skipped). It no longer fails every day.
+- If the owner upgrades Buffer (or another YouTube route is set up): set `youtube_blocked` to false in state.json, then post the `yt_missing` videos to YouTube from the next free slots (one post per day per channel).

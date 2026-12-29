@@ -8,7 +8,7 @@ on:
     - cron: "17 6 * * *"
   push:
     branches: [tdh-engine]
-    paths: [state.json]
+    paths: [state.json, engine/ci_topup.py]
   workflow_dispatch:
 
 permissions:
