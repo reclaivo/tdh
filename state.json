@@ -54,7 +54,11 @@
   177,
   246,
   184,
-  65
+  65,
+  50,
+  170,
+  174,
+  196
  ],
  "used_mid": [
   1,
@@ -107,7 +111,10 @@
   111,
   40,
   206,
-  129
+  129,
+  44,
+  217,
+  31
  ],
  "used_long_cats": [
   "Duas Before Sleeping",
@@ -117,7 +124,8 @@
   "Duas for Protection",
   "Duas of Salah",
   "Duas for Travel",
-  "Daily Life Duas from Waking Up to Leaving Home"
+  "Daily Life Duas from Waking Up to Leaving Home",
+  "Duas for Sickness, Death and the Grave"
  ],
  "videos": [
   {
@@ -2208,7 +2216,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": false
+   "scheduled": true,
+   "yt_url": "https://buffer-media-uploads.s3.amazonaws.com/6b1c6fc501f7f612177f4086/6b35af5be91b07b2f630cc3f"
   },
   {
    "id": "w6_02_mid_yt",
@@ -2233,10 +2242,11 @@
    "starts": [
     0.0
    ],
-   "scheduled": false,
+   "scheduled": true,
    "channels": [
     "youtube"
-   ]
+   ],
+   "yt_url": "https://buffer-media-uploads.s3.amazonaws.com/6b1c6fc501f7f612177f4086/6b35af5da48f01aa3e223b78"
   },
   {
    "id": "w6_06c_short",
@@ -2399,7 +2409,63 @@
     "Dua for Leaving the Masjid",
     "Dua After the Adhan (1)",
     "Dua After the Adhan (2)"
-   ]
+   ],
+   "files": {
+    "landscape": "/home/claude/dua_videos/out_week9/w9_02_long_landscape.mp4"
+   },
+   "T": 694.3,
+   "starts": [
+    0.0,
+    18.2,
+    69.7,
+    84.9,
+    402.9,
+    418.8,
+    439.5,
+    446.5,
+    458.2,
+    462.7,
+    474.7,
+    478.6,
+    482.8,
+    504.2,
+    519.2,
+    538.2,
+    554.0,
+    574.4,
+    591.0,
+    624.6,
+    649.4,
+    657.4
+   ],
+   "yt_title": "Daily Life Duas from Waking Up to Leaving Home | 12 Minutes of Authentic Duas | Hisn al-Muslim",
+   "caption": "Daily Life Duas from Waking Up to Leaving Home from Hisn al-Muslim, with Arabic, transliteration and English translation. 22 authentic duas in about 12 minutes, recited calmly over nature sounds.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nDuas in this video:\n0:00 Dua When Waking Up (1)\n0:18 Dua When Waking Up (2)\n1:10 Dua When Waking Up (3)\n1:25 Dua When Waking Up (4)\n6:43 Dua When Getting Dressed\n6:59 Dua for Wearing New Clothes\n7:20 Dua for Someone in New Clothes (1)\n7:26 Dua for Someone in New Clothes (2)\n7:38 Dua When Undressing\n7:43 Dua for Entering the Restroom\n7:55 Dua for Leaving the Restroom\n7:59 Dua Before Wudu\n8:03 Dua After Wudu (1)\n8:24 Dua After Wudu (2)\n8:39 Dua After Wudu (3)\n8:58 Dua for Leaving the Home (1)\n9:14 Dua for Leaving the Home (2)\n9:34 Dua for Entering the Home\n9:51 Dua for Entering the Masjid\n10:25 Dua for Leaving the Masjid\n10:49 Dua After the Adhan (1)\n10:57 Dua After the Adhan (2)\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\n#dua #islam #hisnulmuslim #theduahour #dailyduas",
+   "names": [
+    "Dua When Waking Up (1)",
+    "Dua When Waking Up (2)",
+    "Dua When Waking Up (3)",
+    "Dua When Waking Up (4)",
+    "Dua When Getting Dressed",
+    "Dua for Wearing New Clothes",
+    "Dua for Someone in New Clothes (1)",
+    "Dua for Someone in New Clothes (2)",
+    "Dua When Undressing",
+    "Dua for Entering the Restroom",
+    "Dua for Leaving the Restroom",
+    "Dua Before Wudu",
+    "Dua After Wudu (1)",
+    "Dua After Wudu (2)",
+    "Dua After Wudu (3)",
+    "Dua for Leaving the Home (1)",
+    "Dua for Leaving the Home (2)",
+    "Dua for Entering the Home",
+    "Dua for Entering the Masjid",
+    "Dua for Leaving the Masjid",
+    "Dua After the Adhan (1)",
+    "Dua After the Adhan (2)"
+   ],
+   "scheduled": true,
+   "yt_url": "https://buffer-media-uploads.s3.amazonaws.com/6b1c6fc501f7f612177f4086/6b35b63be91b07b2f630d6c6"
   },
   {
    "id": "w9_02c_short",
@@ -2413,7 +2479,16 @@
    ],
    "yt_title": "Dua for Breaking the Fast | Hisn al-Muslim 177",
    "thumb": "Dua for Breaking the Fast",
-   "caption": "Dua for Breaking the Fast | Hisn al-Muslim 177\n\nDua for Breaking the Fast (Hisn al-Muslim 177). Learn this dua from the Sunnah:\nO Allah, I ask You by Your mercy which envelopes all things, that You forgive me.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #ramadan"
+   "caption": "Dua for Breaking the Fast | Hisn al-Muslim 177\n\nDua for Breaking the Fast (Hisn al-Muslim 177). Learn this dua from the Sunnah:\nO Allah, I ask You by Your mercy which envelopes all things, that You forgive me.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #ramadan",
+   "files": {
+    "portrait": "/home/claude/dua_videos/out_week9/w9_02c_short_portrait.mp4"
+   },
+   "T": 13.7,
+   "starts": [
+    0.0
+   ],
+   "scheduled": true,
+   "yt_url": "https://buffer-media-uploads.s3.amazonaws.com/6b1c6fc501f7f612177f4086/6b35b65c9f76bf9ccc54a55b"
   },
   {
    "id": "w9_03_short",
@@ -2490,6 +2565,163 @@
    "yt_title": "Dua Before Salam | Hisn al-Muslim 65",
    "thumb": "Dua Before Salam",
    "caption": "Dua Before Salam | Hisn al-Muslim 65\n\nDua Before Salam (Hisn al-Muslim 65). Learn this dua from the Sunnah:\nO Allah, I ask You, as I bear witness that You are Allah, none has the right to be worshipped except You, The One, AS-Samad Who begets not nor was He begotten and there is none like unto Him.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah"
+  },
+  {
+   "id": "w10_01_mid",
+   "kind": "mid",
+   "when": "2027-01-16T19:00:00",
+   "entries": [
+    44
+   ],
+   "page_titles": [
+    "Dua in Sujood"
+   ],
+   "yt_title": "Dua in Sujood | Arabic, Transliteration & English",
+   "thumb": "Dua in Sujood",
+   "caption": "Dua in Sujood | Arabic, Transliteration & English\n\nWhat you will hear:\n- Dua in Sujood (Hisn al-Muslim 44)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah",
+   "names": [
+    "Dua in Sujood"
+   ]
+  },
+  {
+   "id": "w10_02_long",
+   "kind": "long",
+   "when": "2027-01-17T12:00:00",
+   "entries": [
+    147,
+    148,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    243
+   ],
+   "title": "Duas for Sickness, Death and the Grave",
+   "cat": "Sickness & Death",
+   "thumb": "Duas for Sickness, Death and the Grave",
+   "page_titles": [
+    "Dua for Visiting the Sick (1)",
+    "Dua for Visiting the Sick (2)",
+    "Dua of the Seriously Ill (1)",
+    "Dua of the Seriously Ill (2)",
+    "Dua of the Seriously Ill (3)",
+    "Words for the Dying",
+    "Dua When Tragedy Strikes",
+    "Dua for the Deceased",
+    "Dua in the Janazah Prayer (1)",
+    "Dua in the Janazah Prayer (2)",
+    "Dua in the Janazah Prayer (3)",
+    "Dua in the Janazah Prayer (4)",
+    "Janazah Dua for a Child (1)",
+    "Janazah Dua for a Child (2)",
+    "Dua for the Bereaved",
+    "Dua When Burying the Deceased",
+    "Dua After Burial",
+    "Dua for Visiting the Graves",
+    "Dua for Pain in the Body"
+   ]
+  },
+  {
+   "id": "w10_03_short",
+   "kind": "short",
+   "when": "2027-01-17T19:00:00",
+   "entries": [
+    50
+   ],
+   "page_titles": [
+    "Dua of Sajdah Tilawah"
+   ],
+   "yt_title": "Dua of Sajdah Tilawah | Hisn al-Muslim 50",
+   "thumb": "Dua of Sajdah Tilawah",
+   "caption": "Dua of Sajdah Tilawah | Hisn al-Muslim 50\n\nDua of Sajdah Tilawah (Hisn al-Muslim 50). Recite this and share the reward:\nMy face fell prostrate before He who created it and brought forth its faculties of hearing and seeing by His might and power.<< So Blessed is Allah, the best of creators.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah"
+  },
+  {
+   "id": "w10_04_short",
+   "kind": "short",
+   "when": "2027-01-18T19:00:00",
+   "entries": [
+    170
+   ],
+   "page_titles": [
+    "Dua for Rain"
+   ],
+   "yt_title": "Dua for Rain | Hisn al-Muslim 170",
+   "thumb": "Dua for Rain",
+   "caption": "Dua for Rain | Hisn al-Muslim 170\n\nDua for Rain (Hisn al-Muslim 170). Recite this and share the reward:\nO Allah, relieve us, O Allah, relieve us, O Allah, relieve us.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #rain"
+  },
+  {
+   "id": "w10_05_mid",
+   "kind": "mid",
+   "when": "2027-01-19T19:00:00",
+   "entries": [
+    217
+   ],
+   "page_titles": [
+    "Dua When Returning from a Journey"
+   ],
+   "yt_title": "Dua When Returning from a Journey | Arabic, Transliteration & English",
+   "thumb": "Dua When Returning from a Journey",
+   "caption": "Dua When Returning from a Journey | Arabic, Transliteration & English\n\nDuas in this video:\n- Dua When Returning from a Journey (Hisn al-Muslim 217)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #travel",
+   "names": [
+    "Dua When Returning from a Journey"
+   ]
+  },
+  {
+   "id": "w10_06_short",
+   "kind": "short",
+   "when": "2027-01-20T19:00:00",
+   "entries": [
+    174
+   ],
+   "page_titles": [
+    "Dua for the Rain to Stop"
+   ],
+   "yt_title": "Dua for the Rain to Stop | Hisn al-Muslim 174",
+   "thumb": "Dua for the Rain to Stop",
+   "caption": "Dua for the Rain to Stop | Hisn al-Muslim 174\n\nDua for the Rain to Stop (Hisn al-Muslim 174). From Hisn al-Muslim:\nO Allah, let the rain fall around us and not upon us, O Allah, let it fall on the pastures, hills, valleys and the roots of trees.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #rain"
+  },
+  {
+   "id": "w10_07_mid",
+   "kind": "mid",
+   "when": "2027-01-21T19:00:00",
+   "entries": [
+    31
+   ],
+   "page_titles": [
+    "Opening Dua of Salah"
+   ],
+   "yt_title": "Opening Dua of Salah | Arabic, Transliteration & English",
+   "thumb": "Opening Dua of Salah",
+   "caption": "Opening Dua of Salah | Arabic, Transliteration & English\n\nDuas in this video:\n- Opening Dua of Salah (Hisn al-Muslim 31)\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #salah",
+   "names": [
+    "Opening Dua of Salah"
+   ]
+  },
+  {
+   "id": "w10_08_short",
+   "kind": "short",
+   "when": "2027-01-22T19:00:00",
+   "entries": [
+    196
+   ],
+   "page_titles": [
+    "Kaffaratul Majlis"
+   ],
+   "yt_title": "Kaffaratul Majlis | Hisn al-Muslim 196",
+   "thumb": "Kaffaratul Majlis",
+   "caption": "Kaffaratul Majlis | Hisn al-Muslim 196\n\nKaffaratul Majlis (Hisn al-Muslim 196). From Hisn al-Muslim:\nHow perfect You are O Allah, and I praise You. I bear witness that None has the right to be worshipped except You. I seek Your forgiveness and turn to You in repentance.\n\nIf you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com\n\nRecitation: Muhammad Jumah for OpenDua\nArabic, transliteration and translation: OpenDua (opendua.org), CC BY 4.0\nSource: Hisn al-Muslim (Fortress of the Muslim) by Sa'id bin Ali bin Wahf Al-Qahtani\n\n#dua #islam #hisnulmuslim #theduahour #adab"
   }
  ],
  "clips_used": {
@@ -2550,13 +2782,15 @@
    "e7ca1f50-16163-269541522_medium.mp4"
   ],
   "5": [
-   "b6f0e7db-185947-876963225_medium.mp4"
+   "b6f0e7db-185947-876963225_medium.mp4",
+   "64d7f301-23881-337972830_medium.mp4"
   ],
   "109": [
    "d62b545c-153976-817104245_medium.mp4"
   ],
   "3": [
-   "26adebca-327101_medium.mp4"
+   "26adebca-327101_medium.mp4",
+   "ffe90e78-152740-803732906_medium.mp4"
   ],
   "263": [
    "24515-343454414_medium.mp4"
@@ -2569,7 +2803,8 @@
    "140111-774507949_medium.mp4"
   ],
   "2": [
-   "348057_medium.mp4"
+   "348057_medium.mp4",
+   "3684d100-28707-371213524_medium.mp4"
   ],
   "74": [
    "b6f0e7db-185947-876963225_medium.mp4"
@@ -2609,7 +2844,8 @@
    "189813-887078786_medium.mp4"
   ],
   "8": [
-   "64d7f301-23881-337972830_medium.mp4"
+   "64d7f301-23881-337972830_medium.mp4",
+   "d69f5c66-345137_medium.mp4"
   ],
   "100": [
    "6c28aaae-371424_medium.mp4"
@@ -2760,7 +2996,65 @@
    "70796-538877060_medium.mp4",
    "d69f5c66-345137_medium.mp4",
    "31377-386628887_medium.mp4",
+   "217115_medium.mp4",
+   "64d7f301-23881-337972830_medium.mp4"
+  ],
+  "1": [
+   "b6f0e7db-185947-876963225_medium.mp4"
+  ],
+  "4": [
+   "b1aee8fe-360527_medium.mp4"
+  ],
+  "6": [
    "217115_medium.mp4"
+  ],
+  "7": [
+   "16ec9cbc-18420-292228405_medium.mp4"
+  ],
+  "9": [
+   "271161_medium.mp4"
+  ],
+  "10": [
+   "3e7f3b4b-37079-413229597_medium.mp4"
+  ],
+  "11": [
+   "163869-828669760_medium.mp4"
+  ],
+  "12": [
+   "358693_medium.mp4"
+  ],
+  "13": [
+   "d8b3b661-6998-197914451_medium.mp4"
+  ],
+  "14": [
+   "189813-887078786_medium.mp4"
+  ],
+  "15": [
+   "287510_medium.mp4"
+  ],
+  "16": [
+   "22619-328940133_medium.mp4"
+  ],
+  "17": [
+   "31377-386628887_medium.mp4"
+  ],
+  "18": [
+   "9fcbab03-110790-688648716_medium.mp4"
+  ],
+  "20": [
+   "6c28aaae-371424_medium.mp4"
+  ],
+  "21": [
+   "70796-538877060_medium.mp4"
+  ],
+  "22": [
+   "4bce3508-88207-602915574_medium.mp4"
+  ],
+  "23": [
+   "140111-774507949_medium.mp4"
+  ],
+  "177": [
+   "185726-876210695_medium.mp4"
   ]
  },
  "recovered": [
