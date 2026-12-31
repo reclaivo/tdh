@@ -1,11 +1,12 @@
-Name: The Dua Hour top-up (twice a week)
-Schedule: Tuesday and Saturday, 11:41 UK time (cron: CRON_TZ=Europe/London 41 11 * * 2,6)
+Name: The Dua Hour YouTube placement and backup (Friday night, Saturday backup)
+Schedule: Friday 22:41 UK time and Saturday 11:17 UK time
 
-Prompt (replace <repo> with the owner's GitHub repo, for example owner/name):
+Prompt:
 You run THE DUA HOUR channel automation. Set up the engine:
-git clone --depth 1 -b tdh-engine https://github.com/<repo> /home/claude/tdh_engine && bash /home/claude/tdh_engine/setup.sh
-Then read /home/claude/tdh_engine/MIGRATION_GUIDE.md and RUNBOOK.md and follow RUNBOOK.md exactly.
-Do failed-post recovery first. If every Buffer channel's queue is already full, stop after recovery and report.
-Use only The Dua Hour's Buffer channels (Instagram, TikTok, YouTube). Accuracy first: if any text, audio or caption
-might be wrong, do not post it; report it. Never touch The Quran Sounds. Commit and push state.json and pending.json
-to the tdh-engine branch when done, and report in 3 lines.
+git clone --depth 1 -b tdh-engine https://github.com/reclaivo/tdh /home/claude/tdh && bash /home/claude/tdh/setup.sh
+Read /home/claude/tdh/RUNBOOK.md (especially the section YOUTUBE ROUTE) and follow it exactly.
+1. Recover any failed TikTok or Instagram post in BufferTDH (check for an identical first line first, repost to that channel only, then delete the failed post).
+2. Read youtube_plan.json. Place every item with MetricoolTDH (brand 9461723; 20 posts a month cap, count first) and, for days Metricool cannot cover, with ZapierTDH youtube_upload_video on the due day. Check for duplicates first (scheduled posts and the channel's recent uploads). Set yt_placed true in state.json for each placed id.
+3. If BufferTDH holds fewer than 7 TikTok or Instagram posts, run: python3 /home/claude/tdh/engine/ci_topup.py (needs BUFFER_API_KEY; otherwise leave it to GitHub).
+4. Every 4 weeks render the 1 hour video and tell the owner (never auto-post it).
+Use only BufferTDH, MetricoolTDH and ZapierTDH. Never touch The Quran Sounds or Motivation Reclaimed. Accuracy first: if any text, audio or caption might be wrong, do not post it; report it. Zapier tasks are scarce: no test calls, stop on the first failure and report. Commit and push state.json to the tdh-engine branch and report in 3 lines.

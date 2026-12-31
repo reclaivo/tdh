@@ -137,7 +137,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w1_02_mid",
@@ -191,7 +192,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w1_04_mid",
@@ -246,7 +248,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w1_06_mid",
@@ -269,7 +272,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w1_07_short",
@@ -289,7 +293,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w1_08_long",
@@ -366,7 +371,8 @@
     568.7
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w1_09_short",
@@ -386,7 +392,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w1_10_mid",
@@ -433,7 +440,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w1_12_mid",
@@ -456,7 +464,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w1_13_short",
@@ -476,7 +485,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w1_14_mid",
@@ -531,7 +541,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w1_04_single",
@@ -551,7 +562,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w1_14_single",
@@ -572,7 +584,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_01_short",
@@ -592,7 +605,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "all 3 accounts scheduled (YouTube 1 Dec)"
+   "note": "all 3 accounts scheduled (YouTube 1 Dec)",
+   "yt_placed": true
   },
   {
    "id": "w2_02_mid",
@@ -641,7 +655,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 1 Dec with echo"
+   "note": "scheduled 1 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_04_mid",
@@ -882,7 +897,8 @@
    "starts": [
     0.0
    ],
-   "note": "scheduled 27 Nov with echo"
+   "note": "scheduled 27 Nov with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_02_single",
@@ -905,7 +921,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 1 Dec with echo"
+   "note": "scheduled 1 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_04_single",
@@ -928,7 +945,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 1 Dec with echo"
+   "note": "scheduled 1 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_05_single",
@@ -951,7 +969,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 1 Dec with echo"
+   "note": "scheduled 1 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_06_single",
@@ -974,7 +993,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 1 Dec with echo"
+   "note": "scheduled 1 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_07_single",
@@ -997,7 +1017,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 1 Dec with echo"
+   "note": "scheduled 1 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w3_01_mid",
@@ -1039,7 +1060,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 5 Dec with echo"
+   "note": "scheduled 5 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w3_03_mid",
@@ -1081,7 +1103,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 8 Dec"
+   "note": "scheduled 8 Dec",
+   "yt_placed": true
   },
   {
    "id": "w3_06_mid",
@@ -1138,7 +1161,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 5 Dec with echo"
+   "note": "scheduled 5 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_10_single",
@@ -1162,7 +1186,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 5 Dec with echo"
+   "note": "scheduled 5 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_11_single",
@@ -1186,7 +1211,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 5 Dec with echo"
+   "note": "scheduled 5 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_12_single",
@@ -1210,7 +1236,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 5 Dec with echo"
+   "note": "scheduled 5 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w2_13_single",
@@ -1234,7 +1261,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 5 Dec with echo"
+   "note": "scheduled 5 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w3_01_single",
@@ -1258,7 +1286,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 5 Dec with echo"
+   "note": "scheduled 5 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w3_03_single",
@@ -1282,7 +1311,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 5 Dec with echo"
+   "note": "scheduled 5 Dec with echo",
+   "yt_placed": true
   },
   {
    "id": "w4_01_mid",
@@ -1308,7 +1338,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 8 Dec"
+   "note": "scheduled 8 Dec",
+   "yt_placed": true
   },
   {
    "id": "w3_04_single",
@@ -1332,7 +1363,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 8 Dec"
+   "note": "scheduled 8 Dec",
+   "yt_placed": true
   },
   {
    "id": "w3_06_single",
@@ -1356,7 +1388,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 8 Dec"
+   "note": "scheduled 8 Dec",
+   "yt_placed": true
   },
   {
    "id": "w3_07_single",
@@ -1380,7 +1413,8 @@
     0.0
    ],
    "scheduled": true,
-   "note": "scheduled 8 Dec"
+   "note": "scheduled 8 Dec",
+   "yt_placed": true
   },
   {
    "id": "w3_04_long",
@@ -1444,7 +1478,8 @@
     "Hasbiyallahu La Ilaha Illa Huwa",
     "Dua for Pardon and Wellbeing"
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_01_short",
@@ -1466,7 +1501,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_02_mid",
@@ -1491,7 +1527,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_03_short",
@@ -1513,7 +1550,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_04_mid",
@@ -1538,7 +1576,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_05_short",
@@ -1560,7 +1599,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_06_long",
@@ -1631,7 +1671,8 @@
     "Dua When Something Goes Wrong",
     "When Something Pleases or Upsets You"
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_07_short",
@@ -1653,7 +1694,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_08_mid",
@@ -1678,7 +1720,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_09_short",
@@ -1700,7 +1743,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_10_mid",
@@ -1725,7 +1769,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_11_short",
@@ -1747,7 +1792,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w6_14_mid",
@@ -1772,7 +1818,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w7_02_mid",
@@ -1797,7 +1844,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w7_03_long",
@@ -1916,7 +1964,8 @@
     "Dua Between the Two Sajdahs (2)",
     "Dua of Sajdah Tilawah"
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w7_05_mid",
@@ -1941,7 +1990,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w7_07_mid",
@@ -1966,7 +2016,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w8_02_mid",
@@ -1991,7 +2042,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w8_03_long",
@@ -2058,7 +2110,8 @@
     "Dua When Stopping on a Journey",
     "Dua When Returning from a Journey"
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w8_04_short",
@@ -2080,7 +2133,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w8_05_mid",
@@ -2105,7 +2159,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w8_06_short",
@@ -2127,7 +2182,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w8_07_mid",
@@ -2206,7 +2262,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w7_03c_short",
@@ -2232,7 +2289,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w8_03c_short",
@@ -2246,7 +2304,8 @@
    ],
    "channels": [
     "tiktok",
-    "instagram"
+    "instagram",
+    "youtube"
    ],
    "yt_title": "Dua for Doubts in Faith | Hisn al-Muslim 135",
    "thumb": "Dua for Doubts in Faith",
@@ -2258,7 +2317,8 @@
    "starts": [
     0.0
    ],
-   "scheduled": true
+   "scheduled": true,
+   "yt_placed": true
   },
   {
    "id": "w9_01_mid",
@@ -2288,7 +2348,7 @@
   {
    "id": "w9_02_long",
    "kind": "long",
-   "when": "2027-01-10T19:00:00",
+   "when": "2027-01-10T12:00:00",
    "entries": [
     1,
     2,
@@ -2350,10 +2410,6 @@
    ],
    "page_titles": [
     "Dua for Breaking the Fast"
-   ],
-   "channels": [
-    "tiktok",
-    "instagram"
    ],
    "yt_title": "Dua for Breaking the Fast | Hisn al-Muslim 177",
    "thumb": "Dua for Breaking the Fast",

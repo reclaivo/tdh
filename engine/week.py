@@ -13,11 +13,18 @@ BUFFER_START = dt.date(2026, 12, 18)   # Buffer takes over from Publer: 2 posts 
 ONCE_FROM = dt.date(2026, 12, 23)      # owner (13 Dec 2026): from this date on, ONE post a day at 19:00 UK (Sunday = long), no end date
 
 
+LONG_RULE_FROM = dt.date(2027, 1, 10)
+
+
 def slots_for(day):
     """[(kind, 'HH:MM')] for one date (UK time). Long video every Sunday evening.
     Buffer (from 18 Dec 2026, permanent): 08:00 Short + 19:00 mid (Sunday 19:00 = long)."""
     if day <= TRIAL_LAST_DAY or BUFFER_START <= day < ONCE_FROM:
         return [("short", "08:00"), ("long" if day.weekday() == 6 else "mid", "19:00")]
+    if day >= LONG_RULE_FROM and day.weekday() == 6:
+        # owner rule (31 Dec 2026): a Short is posted every day on all platforms, including the long video day;
+        # the long video (YouTube only, once a week) is a separate post at a different time
+        return [("long", "12:00"), ("short", "19:00")]
     return [(ONE_A_DAY[day.weekday()], "19:00")]
 
 
@@ -77,7 +84,8 @@ def plan(week, start):
             title, cat, g = lt, lc, lg
             items.append(dict(id=vid, kind=kind, when=when, entries=[x["n"] for x in g], title=title, cat=cat,
                               thumb=title, page_titles=numbered([x["name"] for x in g])))
-            companion(st, rng, E, week_used, items, vid, when)
+            if when[:10] < str(LONG_RULE_FROM):
+                companion(st, rng, E, week_used, items, vid, when)
     st["videos"] += items; save_state(st)
     for it in items:
         print(it["id"], it["when"], it["entries"], it.get("thumb"))

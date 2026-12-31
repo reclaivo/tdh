@@ -4,8 +4,9 @@
 What it does (in this order):
   1. counts the posts Buffer already holds per channel (limit: 10 per channel on this plan)
   2. plans the next week when fewer than 10 planned videos are left
-  3. for the next planned videos, in time order: renders, checks, uploads straight to Buffer, schedules
-     on YouTube + TikTok + Instagram (long video: YouTube only) until Buffer has no room left
+  3. for the next planned videos, in time order: renders, checks, uploads to Buffer, schedules on TikTok + Instagram
+     until Buffer has no room left; YouTube is NOT sent to Buffer (Free plan refuses it): each YouTube video gets a public
+     link in state.json and an entry in youtube_plan.json for Claude to place via Metricool or Zapier
   4. marks them scheduled in state.json and writes reports/last_run.md
 
 Safety rules (same as RUNBOOK.md): nothing is ever posted twice (a post with the same due time on a channel is
@@ -26,7 +27,10 @@ STATE = os.path.realpath(STATE)
 REPORT_DIR = os.path.join(os.path.dirname(STATE), "reports")
 
 API, UPLOAD = "https://api.buffer.com", "https://uploads.buffer.com/uploads"
-CH = {"youtube": "6b1c71b35ead0a865d9d6012", "tiktok": "6b1c71a05ead0a865d9d5f71", "instagram": "6b1c714b5ead0a865d9d5d0a"}
+CH = {"tiktok": "6b1c71a05ead0a865d9d5f71", "instagram": "6b1c714b5ead0a865d9d5d0a"}   # Buffer takes TikTok and Instagram only
+# YouTube: Buffer refuses automatic YouTube posts on the Free plan (Dec 2026). YouTube goes through Metricool (20 a month)
+# and Zapier instead, placed by Claude's weekly run from youtube_plan.json. This script only prepares the video.
+BUFFER_MEDIA = "https://buffer-media-uploads.s3.amazonaws.com"
 LIMIT = 10                      # scheduled posts per channel on the current Buffer plan
 MIN_LEAD = dt.timedelta(minutes=15)
 CONTACT = "If you notice any mistake or issue in this video, please contact us at tdh@reclaivo.com"
@@ -50,9 +54,14 @@ def iso(d):
 
 
 def targets(v):
+    """Buffer channels only (TikTok, Instagram). The long video and YouTube-only videos have none."""
     if v.get("channels"):
-        return v["channels"]
-    return ["youtube"] if v["kind"] == "long" else ["youtube", "tiktok", "instagram"]
+        return [c for c in v["channels"] if c in CH]
+    return [] if v["kind"] == "long" else ["tiktok", "instagram"]
+
+
+def wants_youtube(v):
+    return "youtube" in v["channels"] if v.get("channels") else True
 
 
 # ---------------------------------------------------------------- Buffer API
@@ -131,9 +140,7 @@ def upload_file(org, path):
 
 def create_post(channel, text, title, due_iso, asset_id, kind):
     md = {}
-    if channel == "youtube":
-        md = {"youtube": {"type": "regularVideo" if kind == "long" else "short", "title": title, "categoryId": "22"}}
-    elif channel == "instagram":
+    if channel == "instagram":
         md = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
     inp = {"text": text, "channelId": CH[channel], "schedulingType": "automatic", "mode": "customScheduled",
            "dueAt": due_iso, "needsApproval": False, "assets": [{"video": {"id": asset_id}}]}
@@ -228,6 +235,33 @@ def build_caption(v):
 
 
 # ---------------------------------------------------------------- main
+def yt_pending(st, now):
+    """Videos that must still be placed on YouTube (Metricool or Zapier) by Claude's weekly run."""
+    out = []
+    for v in sorted(st["videos"], key=lambda x: x["when"]):
+        if v["when"] >= BUFFER_FROM and wants_youtube(v) and not v.get("yt_placed") and not v.get("skipped") and v.get("yt_url"):
+            if uk_to_utc(v["when"]) > now:
+                out.append(v)
+    return out
+
+
+def write_youtube_plan(st, now):
+    items = []
+    for v in yt_pending(st, now):
+        try:
+            text, title = build_caption(v)
+        except Exception as e:
+            log(f"youtube plan: caption for {v['id']} failed: {e}"); continue
+        items.append({"id": v["id"], "due_uk": v["when"], "type": "video" if v["kind"] == "long" else "short",
+                      "title": title, "description": text.split("\n", 1)[1].strip() if "\n" in text else text, "video_url": v["yt_url"]})
+    if not DRY:
+        json.dump({"updated": now.strftime("%Y-%m-%d %H:%M UTC"),
+                   "how": "Claude places each item on YouTube via MetricoolTDH (brand 9461723, 20 posts a month) or ZapierTDH youtube_upload_video, "
+                          "then sets yt_placed true for that id in state.json. Long video: Sunday 12:00 UK, a Short is posted every day at 19:00 UK.",
+                   "items": items}, open(os.path.join(os.path.dirname(STATE), "youtube_plan.json"), "w"), indent=1, ensure_ascii=False)
+    return items
+
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     st = read_state()
@@ -242,10 +276,11 @@ def main():
         except Exception as e:
             print("CHECK FAILED:", e); set_output(work="no", reason="api error"); return 1
         print("scheduled per channel:", counts)
-        work = bool(queue) is False or len(queue) < 10          # needs planning
-        if queue:
-            ch0 = targets(queue[0])
-            work = work or any(counts[c] < LIMIT for c in ch0)
+        work = len(queue) < 10                                    # needs planning
+        for v in queue[:3]:
+            ch = targets(v)
+            if (not ch and wants_youtube(v) and not v.get("yt_url")) or any(counts[c] < LIMIT for c in ch):
+                work = True
         set_output(work="yes" if work else "no", reason=f"counts {counts}, planned left {len(queue)}")
         return 0
 
@@ -275,17 +310,15 @@ def main():
         subprocess.run([sys.executable, "week.py", "plan", str(wk), str(start)], cwd=ROOT, check=True)
         st = read_state(); queue = pending(st)
 
-    # 2. schedule in time order until Buffer has no room
+    # 2. prepare in time order: TikTok and Instagram go to Buffer until it has no room; YouTube videos are uploaded
+    #    to Buffer storage only (to get a public link) and listed in youtube_plan.json for Claude to place.
     warnings = []
-    yt_blocked = False   # per run only: YouTube is tried again on every run
     for v in queue:
-        chans = [c for c in targets(v) if not (c == "youtube" and yt_blocked)]
+        chans = targets(v)
         due = uk_to_utc(v["when"])
         if due <= now + MIN_LEAD:
             problems.append(f"{v['id']} slot {v['when']} UK is already in the past or too close: Claude must re-time the queue")
             break
-        if not chans:   # only YouTube was wanted and YouTube is refused this run: leave it unscheduled, retry next run
-            warnings.append(f"{v['id']} is YouTube only and YouTube is refused this run: retried next run"); continue
         full = [c for c in chans if counts[c] >= LIMIT and due.strftime("%Y-%m-%dT%H:%M") not in existing.get(c, set())]
         if full:
             log(f"stop: no room on {full} for {v['id']}"); break
@@ -306,34 +339,34 @@ def main():
                 break
             text, title = build_caption(v)
             asset = "dry" if DRY else upload_file(org, path)
-            ok = True; yt_failed = False
             for c in chans:
                 if due.strftime("%Y-%m-%dT%H:%M") in existing.get(c, set()):
                     log(f"{v['id']} already on {c}, skipped"); continue
-                try:
-                    create_post(c, text, title, iso(due), asset, v["kind"])
-                except Exception as e:
-                    if c == "youtube" and "plan" in str(e).lower():   # Buffer refuses automatic YouTube posts right now
-                        yt_blocked = True; yt_failed = True
-                        warnings.append(f"YouTube refused by Buffer for {v['id']}: {e}")
-                        continue
-                    raise
+                create_post(c, text, title, iso(due), asset, v["kind"])
                 counts[c] += 1
             if DRY:
                 break
-            if yt_failed:   # TikTok and Instagram are done, YouTube is retried next run (existing slots are skipped)
-                continue
             for x in st["videos"]:
                 if x["id"] == v["id"]:
                     x["scheduled"] = True
+                    if wants_youtube(v) and not x.get("yt_url"):
+                        x["yt_url"] = f"{BUFFER_MEDIA}/{org}/{asset}"
             json.dump(st, open(STATE, "w"), indent=1, ensure_ascii=False)
-            done.append(f"{v['id']} {v['when']} UK on {', '.join(chans)}")
-            log("scheduled", done[-1])
+            done.append(f"{v['id']} {v['when']} UK on {', '.join(chans) or 'no Buffer channel'}" + (" + YouTube plan" if wants_youtube(v) else ""))
+            log("prepared", done[-1])
         except Exception as e:
             problems.append(f"{v['id']}: {e}")
             break
 
-    # 3. report
+    # 3. YouTube plan for Claude, and a warning when a YouTube video due soon is still not placed
+    st = read_state()
+    plan_items = write_youtube_plan(st, now)
+    for it in plan_items:
+        hrs = (uk_to_utc(it["due_uk"]) - now).total_seconds() / 3600
+        if hrs < 72:
+            problems.append(f"YouTube video {it['id']} due {it['due_uk']} UK is not placed in Metricool or Zapier yet: Claude's run must place it")
+
+    # 4. report
     last = {}
     if not DRY:
         for c, i in CH.items():
@@ -341,14 +374,14 @@ def main():
             last[c] = ds[-1] if ds else "none"
     os.makedirs(REPORT_DIR, exist_ok=True)
     rep = [f"# Last GitHub top-up: {now:%Y-%m-%d %H:%M} UTC", "",
-           f"- Scheduled this run: {len(done)}", *[f"  - {d}" for d in done],
-           f"- Posts held before: {before}", f"- Posts held now: {counts}", f"- Last scheduled post per channel: {last}",
-           f"- YouTube refused by Buffer this run: {yt_blocked}",
+           f"- Prepared this run: {len(done)}", *[f"  - {d}" for d in done],
+           f"- Buffer posts held before: {before}", f"- Buffer posts held now: {counts}", f"- Last scheduled post per channel: {last}",
+           f"- YouTube videos waiting for Claude to place them (Metricool or Zapier): {len(plan_items)}", *[f"  - {i['id']} {i['due_uk']}" for i in plan_items],
            *[f"- Note: {w}" for w in warnings],
            f"- Problems: {'none' if not problems else ''}", *[f"  - {p}" for p in problems], "", "## Log", *[f"    {l}" for l in LOG]]
     if not DRY:
         open(os.path.join(REPORT_DIR, "last_run.md"), "w").write("\n".join(rep) + "\n")
-    print("\n".join(rep[:12]))
+    print("\n".join(rep[:14]))
     return 1 if problems else 0
 
 
