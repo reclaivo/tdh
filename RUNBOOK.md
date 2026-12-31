@@ -76,3 +76,9 @@ Update 29 Dec 2026: the YouTube refusal is no longer remembered in state.json. E
 - A Short is posted every day on all platforms, long video days included. The long video (YouTube only, over 5 minutes, once a week) is a separate post on Sunday at 12:00 UK; Sunday 19:00 is a normal Short. Plans from 10 Jan 2027 follow this (week.py LONG_RULE_FROM).
 - If the duas run out, the planner restarts from dua 1 with a different background clip (rule 6 of MIGRATION_GUIDE section 1). Keep repeating.
 - The GitHub job fails (and emails the owner) when a YouTube video due within 72 hours is still in `youtube_plan.json`.
+
+## YOUTUBE AUTOMATIC FIRING (31 Dec 2026)
+- Zapier cannot schedule YouTube, so GitHub supplies the timing. The Zapier workflow "TDH YouTube Upload (fired by GitHub)" (id 01a2c9b3-3f49-7203-be0a-0794aa6d05f2, ZapierTDH, webhook trigger) uploads whatever it is sent. `.github/workflows/tdh-youtube.yml` runs `engine/yt_fire.py` every 15 minutes around 12:00 and 19:00 UK. It sends every video that wants YouTube, has `yt_url`, is not `yt_placed` and is due now to the hook (secret ZAPIER_YT_HOOK), then saves `yt_placed: true` and `yt_via: zapier` and pushes at once. One Zapier task per upload.
+- Claude's weekly run may place videos in Metricool earlier (set `yt_placed: true`, `yt_via: metricool`) to save Zapier tasks (Metricool: 20 a month). Anything left unplaced is fired by GitHub at its due time. So YouTube never depends on Claude being online.
+- Weekly check by Claude: find_video on the channel (ZapierTDH youtube_find_video) must show each video fired in the last week. A hook can answer 200 and the upload still fail. If one is missing, check the workflow runs (list_workflow_runs), and upload it once with youtube_upload_video only if it is truly absent.
+- yt_fire.py never fires a video more than 36 hours late and fails the job (owner gets an email) in that case.

@@ -351,6 +351,8 @@ def main():
                     x["scheduled"] = True
                     if wants_youtube(v) and not x.get("yt_url"):
                         x["yt_url"] = f"{BUFFER_MEDIA}/{org}/{asset}"
+                        x["yt_title"] = title
+                        x["yt_desc"] = text.split("\n", 1)[1].strip() if "\n" in text else text
             json.dump(st, open(STATE, "w"), indent=1, ensure_ascii=False)
             done.append(f"{v['id']} {v['when']} UK on {', '.join(chans) or 'no Buffer channel'}" + (" + YouTube plan" if wants_youtube(v) else ""))
             log("prepared", done[-1])
