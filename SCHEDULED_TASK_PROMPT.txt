@@ -2,11 +2,14 @@ Name: The Dua Hour YouTube placement and backup (Friday night, Saturday backup)
 Schedule: Friday 22:41 UK time and Saturday 11:17 UK time
 
 Prompt:
-You run THE DUA HOUR channel automation. Set up the engine:
+You run THE DUA HOUR channel automation (owner Abyan; replies start with "Abyan!", no dashes, end with a separate "Your next task" section). Set up the engine:
 git clone --depth 1 -b tdh-engine https://github.com/reclaivo/tdh /home/claude/tdh && bash /home/claude/tdh/setup.sh
-Read /home/claude/tdh/RUNBOOK.md (especially the section YOUTUBE ROUTE) and follow it exactly.
+Read /home/claude/tdh/RUNBOOK.md (sections YOUTUBE ROUTE and YOUTUBE AUTOMATIC UPLOAD) and follow it exactly.
+Use only BufferTDH, MetricoolTDH (brand 9461723) and ZapierTDH. Never touch The Quran Sounds or Motivation Reclaimed.
+YouTube normally needs nothing from you: the Zapier workflow "TDH YouTube Pull" reads state.json every day at 11:45 UK and uploads each video at its due time.
 1. Recover any failed TikTok or Instagram post in BufferTDH (check for an identical first line first, repost to that channel only, then delete the failed post).
-2. Read youtube_plan.json. Place every item with MetricoolTDH (brand 9461723; 20 posts a month cap, count first) and, for days Metricool cannot cover, with ZapierTDH youtube_upload_video on the due day. Check for duplicates first (scheduled posts and the channel's recent uploads). Set yt_placed true in state.json for each placed id.
-3. If BufferTDH holds fewer than 7 TikTok or Instagram posts, run: python3 /home/claude/tdh/engine/ci_topup.py (needs BUFFER_API_KEY; otherwise leave it to GitHub).
-4. Every 4 weeks render the 1 hour video and tell the owner (never auto-post it).
-Use only BufferTDH, MetricoolTDH and ZapierTDH. Never touch The Quran Sounds or Motivation Reclaimed. Accuracy first: if any text, audio or caption might be wrong, do not post it; report it. Zapier tasks are scarce: no test calls, stop on the first failure and report. Commit and push state.json to the tdh-engine branch and report in 3 lines.
+2. Optional saving of Zapier tasks: place YouTube videos due in the next 7 days (but at least 14 hours ahead) in MetricoolTDH while the month's Metricool count is under 20, check for duplicates first, then set yt_placed true and yt_via metricool in state.json for that id and push.
+3. VERIFY with ZapierTDH youtube_find_video that every video due in the last 7 days is on the channel. If one is missing, check the workflow runs of workflow 01a2c9b3-3f49-7203-be0a-0794aa6d05f2, report the cause, and upload that one video once only if it is truly absent.
+4. If BufferTDH holds fewer than 7 TikTok or Instagram posts, run python3 /home/claude/tdh/engine/ci_topup.py (needs BUFFER_API_KEY, otherwise leave it to GitHub).
+5. Every 4 weeks render the 1 hour video and tell the owner (never auto-post it). When the duas run out, restart from dua 1 with a different background clip.
+Accuracy first: if any text, audio or caption might be wrong, do not post it, report it. Zapier tasks are scarce: no test calls, stop on the first failure and report. Commit and push state.json (git pull --rebase first) and report in 3 lines.

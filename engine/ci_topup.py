@@ -360,13 +360,15 @@ def main():
             problems.append(f"{v['id']}: {e}")
             break
 
-    # 3. YouTube plan for Claude, and a warning when a YouTube video due soon is still not placed
+    # 3. YouTube: the Zapier workflow "TDH YouTube Pull" reads state.json from this public repo and uploads each video at its
+    #    due time (no secret needed). Here we only warn when a video due soon has no public video link prepared yet.
     st = read_state()
     plan_items = write_youtube_plan(st, now)
-    for it in plan_items:
-        hrs = (uk_to_utc(it["due_uk"]) - now).total_seconds() / 3600
-        if hrs < 72:
-            problems.append(f"YouTube video {it['id']} due {it['due_uk']} UK is not placed in Metricool or Zapier yet: Claude's run must place it")
+    for v in st["videos"]:
+        if v["when"] >= BUFFER_FROM and wants_youtube(v) and not v.get("yt_placed") and not v.get("skipped") and not v.get("yt_url"):
+            hrs = (uk_to_utc(v["when"]) - now).total_seconds() / 3600
+            if 0 < hrs < 36:
+                problems.append(f"YouTube video {v['id']} due {v['when']} UK has no prepared video link yet, Zapier cannot upload it")
 
     # 4. report
     last = {}
@@ -378,7 +380,7 @@ def main():
     rep = [f"# Last GitHub top-up: {now:%Y-%m-%d %H:%M} UTC", "",
            f"- Prepared this run: {len(done)}", *[f"  - {d}" for d in done],
            f"- Buffer posts held before: {before}", f"- Buffer posts held now: {counts}", f"- Last scheduled post per channel: {last}",
-           f"- YouTube videos waiting for Claude to place them (Metricool or Zapier): {len(plan_items)}", *[f"  - {i['id']} {i['due_uk']}" for i in plan_items],
+           f"- YouTube videos waiting (Zapier uploads each at its due time unless Claude placed it in Metricool): {len(plan_items)}", *[f"  - {i['id']} {i['due_uk']}" for i in plan_items],
            *[f"- Note: {w}" for w in warnings],
            f"- Problems: {'none' if not problems else ''}", *[f"  - {p}" for p in problems], "", "## Log", *[f"    {l}" for l in LOG]]
     if not DRY:
