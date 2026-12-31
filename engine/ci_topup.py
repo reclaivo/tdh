@@ -235,6 +235,11 @@ def build_caption(v):
 
 
 # ---------------------------------------------------------------- main
+def needs_yt_text(v, now):
+    return (v["when"] >= BUFFER_FROM and wants_youtube(v) and v.get("yt_url") and not v.get("yt_placed") and not v.get("skipped")
+            and not (v.get("yt_title") and v.get("yt_desc")) and uk_to_utc(v["when"]) > now)
+
+
 def yt_pending(st, now):
     """Videos that must still be placed on YouTube (Metricool or Zapier) by Claude's weekly run."""
     out = []
@@ -281,6 +286,8 @@ def main():
             ch = targets(v)
             if (not ch and wants_youtube(v) and not v.get("yt_url")) or any(counts[c] < LIMIT for c in ch):
                 work = True
+        if any(needs_yt_text(v, now) for v in st["videos"]):
+            work = True                                           # a prepared video still lacks its YouTube title or description
         set_output(work="yes" if work else "no", reason=f"counts {counts}, planned left {len(queue)}")
         return 0
 
@@ -359,6 +366,20 @@ def main():
         except Exception as e:
             problems.append(f"{v['id']}: {e}")
             break
+
+    # 2b. backfill the YouTube title and description for videos prepared before those fields existed
+    st = read_state()
+    for v in st["videos"]:
+        if needs_yt_text(v, now):
+            try:
+                text, title = build_caption(v)
+                v["yt_title"] = title
+                v["yt_desc"] = text.split("\n", 1)[1].strip() if "\n" in text else text
+                log("backfilled YouTube text for", v["id"])
+            except Exception as e:
+                problems.append(f"{v['id']}: YouTube text could not be built: {e}")
+    if not DRY:
+        json.dump(st, open(STATE, "w"), indent=1, ensure_ascii=False)
 
     # 3. YouTube: the Zapier workflow "TDH YouTube Pull" reads state.json from this public repo and uploads each video at its
     #    due time (no secret needed). Here we only warn when a video due soon has no public video link prepared yet.
