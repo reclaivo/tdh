@@ -1,12 +1,11 @@
-# Last GitHub top-up: 2027-01-01 14:56 UTC
+# Last GitHub top-up: 2027-01-02 13:41 UTC
 
 - Prepared this run: 1
-  - w9_03_short 2027-01-11T19:00:00 UK on tiktok, instagram + YouTube plan
+  - w9_04_mid 2027-01-12T19:00:00 UK on tiktok, instagram + YouTube plan
 - Buffer posts held before: {'tiktok': 9, 'instagram': 9}
 - Buffer posts held now: {'tiktok': 10, 'instagram': 10}
-- Last scheduled post per channel: {'tiktok': '2027-01-11T19:00:00.000Z', 'instagram': '2027-01-11T19:00:00.000Z'}
+- Last scheduled post per channel: {'tiktok': '2027-01-12T19:00:00.000Z', 'instagram': '2027-01-12T19:00:00.000Z'}
 - YouTube videos waiting (Zapier uploads each at its due time unless Claude placed it in Metricool): 13
-  - w6_09_short 2027-01-01T19:00:00
   - w8_02_mid 2027-01-02T19:00:00
   - w8_03_long 2027-01-03T19:00:00
   - w8_03c_short 2027-01-03T19:00:00
@@ -19,9 +18,10 @@
   - w9_02_long 2027-01-10T12:00:00
   - w9_02c_short 2027-01-10T19:00:00
   - w9_03_short 2027-01-11T19:00:00
+  - w9_04_mid 2027-01-12T19:00:00
 - Problems: none
 
 ## Log
     Buffer holds per channel: {'tiktok': 9, 'instagram': 9}
-    prepared w9_03_short 2027-01-11T19:00:00 UK on tiktok, instagram + YouTube plan
-    stop: no room on ['tiktok', 'instagram'] for w9_04_mid
+    prepared w9_04_mid 2027-01-12T19:00:00 UK on tiktok, instagram + YouTube plan
+    stop: no room on ['tiktok', 'instagram'] for w9_05_short
